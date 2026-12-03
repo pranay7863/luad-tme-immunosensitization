@@ -8,8 +8,13 @@ authors:
     email: "hello@stylomo.com"
     affiliation: "Stylomo AI Technologies Private Limited"
 version: "1.0.0"
+doi: "10.5281/zenodo.24782920"
 date-released: "2026-12-03"
 license: Apache-2.0
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24782920"
+    description: "Zenodo Preprint Archive v1.0.0"
 repository-code: "https://github.com/pranay7863/luad-tme-immunosensitization"
 url: "https://stylomo.com"
 keywords:

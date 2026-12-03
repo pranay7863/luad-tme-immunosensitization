@@ -3,7 +3,7 @@
 **Pranay Nitin Mane**  
 Stylomo AI Technologies Private Limited, Dhule, Maharashtra, India  
 Correspondence: `hello@stylomo.com` | `https://stylomo.com`  
-Date: December 3, 2026 | License: CC BY 4.0 (Manuscript) / Apache 2.0 (Code)
+**Date:** December 3, 2026 | **DOI:** [10.5281/zenodo.24782920](https://doi.org/10.5281/zenodo.24782920) | **License:** CC BY 4.0 (Manuscript) / Apache 2.0 (Code)
 
 ---
 

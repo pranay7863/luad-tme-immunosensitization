@@ -1,5 +1,6 @@
 # Patient-Stratified Immuno-Sensitization, Translational Escape Switches, and Multi-Cell Microenvironment Reprogramming in Human Lung Adenocarcinoma
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24782920.svg)](https://doi.org/10.5281/zenodo.24782920)
 [![Preprint PDF](https://img.shields.io/badge/Preprint-PDF%20(4%20pages)-b31b1b.svg)](paper/preprint.pdf)
 [![Prior Audit DOI](https://img.shields.io/badge/Prior%20Audit%20DOI-10.5281%2Fzenodo.24750051-blue.svg)](https://doi.org/10.5281/zenodo.24750051)
 [![License: Apache 2.0 / CC BY 4.0](https://img.shields.io/badge/License-Apache%202.0%20%2F%20CC%20BY%204.0-green.svg)](LICENSE)
@@ -101,8 +102,9 @@ If you use this work, please cite both this repository (`v1.0.0`) and our method
   title        = {Patient-Stratified Immuno-Sensitization, Translational Escape Switches, and Multi-Cell Microenvironment Reprogramming in Human Lung Adenocarcinoma},
   year         = {2026},
   month        = dec,
-  publisher    = {Stylomo AI Technologies Private Limited / GitHub},
+  publisher    = {Zenodo},
   version      = {1.0.0},
-  url          = {https://github.com/pranay7863/luad-tme-immunosensitization}
+  doi          = {10.5281/zenodo.24782920},
+  url          = {https://doi.org/10.5281/zenodo.24782920}
 }
 ```
