@@ -1,0 +1,97 @@
+{
+  "mechanisms": [
+    {
+      "action_type": "BLOCKER",
+      "binding_site_comment": null,
+      "direct_interaction": 1,
+      "disease_efficacy": 1,
+      "max_phase": 4,
+      "mec_id": 868,
+      "mechanism_comment": null,
+      "mechanism_of_action": "Sodium channel protein type IV alpha subunit blocker",
+      "mechanism_refs": [
+        {
+          "ref_id": "12761351",
+          "ref_type": "PubMed",
+          "ref_url": "http://europepmc.org/abstract/MED/12761351"
+        }
+      ],
+      "molecular_mechanism": 1,
+      "molecule_chembl_id": "CHEMBL1200749",
+      "parent_molecule_chembl_id": "CHEMBL1201193",
+      "record_id": 1344826,
+      "selectivity_comment": null,
+      "site_id": null,
+      "target_chembl_id": "CHEMBL2072",
+      "variant_sequence": null
+    },
+    {
+      "action_type": "INHIBITOR",
+      "binding_site_comment": null,
+      "direct_interaction": 1,
+      "disease_efficacy": 1,
+      "max_phase": 4,
+      "mec_id": 1054,
+      "mechanism_comment": null,
+      "mechanism_of_action": "HMG-CoA reductase inhibitor",
+      "mechanism_refs": [
+        {
+          "ref_id": "label/2013/022363s012lbl.pdf",
+          "ref_type": "FDA",
+          "ref_url": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2013/022363s012lbl.pdf"
+        }
+      ],
+      "molecular_mechanism": 1,
+      "molecule_chembl_id": "CHEMBL1237061",
+      "parent_molecule_chembl_id": "CHEMBL1201753",
+      "record_id": 1343985,
+      "selectivity_comment": null,
+      "site_id": null,
+      "target_chembl_id": "CHEMBL402",
+      "variant_sequence": null
+    },
+    {
+      "action_type": "BLOCKER",
+      "binding_site_comment": null,
+      "direct_interaction": 1,
+      "disease_efficacy": 1,
+      "max_phase": 4,
+      "mec_id": 1951,
+      "mechanism_comment": null,
+      "mechanism_of_action": "Sodium channel alpha subunit blocker",
+      "mechanism_refs": [
+        {
+          "ref_id": "setid=c6613708-c1f7-4f5c-91a3-ebbc1d7905c6#nlm34090-1",
+          "ref_type": "DailyMed",
+          "ref_url": "http://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6613708-c1f7-4f5c-91a3-ebbc1d7905c6#nlm34090-1"
+        },
+        {
+          "ref_id": "15635807",
+          "ref_type": "PubMed",
+          "ref_url": "http://europepmc.org/abstract/MED/15635807"
+        },
+        {
+          "ref_id": "8799190",
+          "ref_type": "PubMed",
+          "ref_url": "http://europepmc.org/abstract/MED/8799190"
+        }
+      ],
+      "molecular_mechanism": 1,
+      "molecule_chembl_id": "CHEMBL1889140",
+      "parent_molecule_chembl_id": "CHEMBL1077896",
+      "record_id": 1679382,
+      "selectivity_comment": null,
+      "site_id": null,
+      "target_chembl_id": "CHEMBL2331043",
+      "variant_sequence": null
+    }
+  ],
+  "page_meta": {
+    "limit": 20,
+    "next": null,
+    "offset": 0,
+    "previous": null,
+    "total_count": 3
+  },
+  "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+}

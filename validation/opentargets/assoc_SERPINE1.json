@@ -1,0 +1,330 @@
+{
+  "target": {
+    "id": "ENSG00000106366",
+    "approvedSymbol": "SERPINE1",
+    "associatedDiseases": {
+      "count": 1635,
+      "rows": [
+        {
+          "disease": {
+            "id": "MONDO_0013227",
+            "name": "congenital plasminogen activator inhibitor type 1 deficiency"
+          },
+          "datasourceScores": [
+            {
+              "id": "genomics_england",
+              "score": 0.8274613634158176
+            },
+            {
+              "id": "eva",
+              "score": 0.6736579003323482
+            },
+            {
+              "id": "clingen",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "uniprot_literature",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "orphanet",
+              "score": 0.607930797611621
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005399",
+            "name": "venous thromboembolism"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.5403425688903435
+            },
+            {
+              "id": "europepmc",
+              "score": 0.9109092085783702
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "HP_0001892",
+            "name": "Abnormal bleeding"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.4377101742803672
+            },
+            {
+              "id": "europepmc",
+              "score": 0.09726892761785938
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005010",
+            "name": "coronary artery disorder"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.30629708071088424
+            },
+            {
+              "id": "europepmc",
+              "score": 0.9285959445609796
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_1060198",
+            "name": "ischemic stroke"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.29640183622526883
+            },
+            {
+              "id": "europepmc",
+              "score": 0.72892777511031
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MP_0001914",
+            "name": "hemorrhage"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.24317231904464845
+            },
+            {
+              "id": "europepmc",
+              "score": 0.40036171111038815
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005148",
+            "name": "type 2 diabetes mellitus"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9605425396496853
+            },
+            {
+              "id": "impc",
+              "score": 0.24992035089813744
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0000831",
+            "name": "thrombotic disease"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.19453785523571876
+            },
+            {
+              "id": "europepmc",
+              "score": 0.19552823910885053
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0004989",
+            "name": "breast carcinoma"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9495684695104805
+            },
+            {
+              "id": "expression_atlas",
+              "score": 0.2800129253799127
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "EFO_0000195",
+            "name": "metabolic syndrome"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9441910028586582
+            },
+            {
+              "id": "impc",
+              "score": 0.26055913985634077
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0004975",
+            "name": "Alzheimer disease"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.8930013539315953
+            },
+            {
+              "id": "clinical_precedence",
+              "score": 0.07599134970145263
+            },
+            {
+              "id": "expression_atlas",
+              "score": 0.026048860552657104
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005070",
+            "name": "neoplasm"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9893097492102128
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0018177",
+            "name": "glioblastoma"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9468913169957737
+            },
+            {
+              "id": "expression_atlas",
+              "score": 0.15426196650030466
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005580",
+            "name": "esophageal squamous cell carcinoma"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9091028282734833
+            },
+            {
+              "id": "expression_atlas",
+              "score": 0.2949072299213974
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005015",
+            "name": "diabetes mellitus"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9003393690381696
+            },
+            {
+              "id": "impc",
+              "score": 0.30499888116175033
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0001056",
+            "name": "gastric cancer"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9751342563223447
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "HP_0002239",
+            "name": "Gastrointestinal hemorrhage"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.19453785523571876
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0004992",
+            "name": "cancer"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9635908419222791
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0007254",
+            "name": "breast cancer"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.958448677399334
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0100096",
+            "name": "COVID-19"
+          },
+          "datasourceScores": [
+            {
+              "id": "europepmc",
+              "score": 0.9110923669200938
+            },
+            {
+              "id": "expression_atlas",
+              "score": 0.15517791104140005
+            }
+          ]
+        },
+        {
+          "_truncated": "(Showing 20 of 1635 rows)"
+        }
+      ]
+    }
+  }
+}

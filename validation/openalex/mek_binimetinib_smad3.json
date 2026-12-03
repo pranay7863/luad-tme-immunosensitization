@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 17,
+    "db_response_time_ms": 73,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (binimetinib trametinib SMAD3 TGF-beta interferon lung cancer) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (binimetinib trametinib SMAD3 TGF-beta interferon lung cancer) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "binimetinib trametinib SMAD3 TGF-beta interferon lung cancer",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:binimetinib trametinib SMAD3 TGF-beta interferon lung cancer&sort=cited_by_count:desc&per_page=5&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4386223335",
+      "doi": "https://doi.org/10.1186/s13045-023-01497-3",
+      "display_name": "Recent advances in targeted strategies for triple-negative breast cancer",
+      "publication_year": 2023,
+      "cited_by_count": 397
+    },
+    {
+      "id": "https://openalex.org/W4316037931",
+      "doi": "https://doi.org/10.3390/ijms24021601",
+      "display_name": "Phenotype Switching and the Melanoma Microenvironment; Impact on Immunotherapy and Drug Resistance",
+      "publication_year": 2023,
+      "cited_by_count": 100
+    },
+    {
+      "id": "https://openalex.org/W2974416662",
+      "doi": "https://doi.org/10.3390/cancers11091374",
+      "display_name": "Targeting Autophagy for Overcoming Resistance to Anti-EGFR Treatments",
+      "publication_year": 2019,
+      "cited_by_count": 87
+    },
+    {
+      "id": "https://openalex.org/W4409698799",
+      "doi": "https://doi.org/10.3390/cancers17091408",
+      "display_name": "Advancing Cancer Treatment: A Review of Immune Checkpoint Inhibitors and Combination Strategies",
+      "publication_year": 2025,
+      "cited_by_count": 80
+    },
+    {
+      "id": "https://openalex.org/W2982531324",
+      "doi": "https://doi.org/10.7150/thno.37218",
+      "display_name": "Small molecules as theranostic agents in cancer immunology",
+      "publication_year": 2019,
+      "cited_by_count": 63
+    }
+  ],
+  "group_by": []
+}

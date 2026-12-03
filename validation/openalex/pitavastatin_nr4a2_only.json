@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 8,
+    "db_response_time_ms": 40,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (pitavastatin Nurr1 NR4A2) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (pitavastatin Nurr1 NR4A2) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "pitavastatin Nurr1 NR4A2",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:pitavastatin Nurr1 NR4A2&sort=cited_by_count:desc&per_page=5&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2940676612",
+      "doi": "https://doi.org/10.1016/j.mce.2019.04.016",
+      "display_name": "Alternative retinoid X receptor (RXR) ligands",
+      "publication_year": 2019,
+      "cited_by_count": 101
+    },
+    {
+      "id": "https://openalex.org/W2808515327",
+      "doi": "https://doi.org/10.3390/ijms19082354",
+      "display_name": "Retinoid X Receptor Antagonists",
+      "publication_year": 2018,
+      "cited_by_count": 51
+    },
+    {
+      "id": "https://openalex.org/W4225245843",
+      "doi": "https://doi.org/10.1002/advs.202104640",
+      "display_name": "Nurr1 Modulation Mediates Neuroprotective Effects of Statins",
+      "publication_year": 2022,
+      "cited_by_count": 39
+    },
+    {
+      "id": "https://openalex.org/W2258271733",
+      "doi": "https://doi.org/10.1161/atvbaha.115.306891",
+      "display_name": "Antithrombotic Effects of Nur77 and Nor1 Are Mediated Through Upregulating Thrombomodulin Expression in Endothelial Cells",
+      "publication_year": 2015,
+      "cited_by_count": 30
+    },
+    {
+      "id": "https://openalex.org/W4390015963",
+      "doi": "https://doi.org/10.14670/hh-18-689",
+      "display_name": "Natural products and synthetic analogs as selective orphan nuclear receptor 4A (NR4A) modulators.",
+      "publication_year": 2024,
+      "cited_by_count": 14
+    }
+  ],
+  "group_by": []
+}

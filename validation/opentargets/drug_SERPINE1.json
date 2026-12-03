@@ -1,0 +1,217 @@
+{
+  "target": {
+    "id": "ENSG00000106366",
+    "approvedSymbol": "SERPINE1",
+    "tractability": [
+      {
+        "modality": "SM",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Advanced Clinical",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Structure with Ligand",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "High-Quality Ligand",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "High-Quality Pocket",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "Med-Quality Pocket",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Druggable Family",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt loc high conf",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "GO CC high conf",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt loc med conf",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt SigP or TMHMM",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "GO CC med conf",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "Human Protein Atlas loc",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Literature",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "UniProt Ubiquitination",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Database Ubiquitination",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Half-life Data",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Small Molecule Binder",
+        "value": true
+      },
+      {
+        "modality": "OC",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "OC",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "OC",
+        "label": "Phase 1 Clinical",
+        "value": false
+      }
+    ],
+    "safetyLiabilities": [
+      {
+        "event": "regulation of gene expression",
+        "eventId": null,
+        "biosamples": [
+          {
+            "cellFormat": "primary cell",
+            "cellLabel": "bronchial epithelial cells",
+            "tissueLabel": null
+          },
+          {
+            "cellFormat": "primary cell",
+            "cellLabel": "foreskin fibroblast",
+            "tissueLabel": null
+          }
+        ],
+        "effects": [],
+        "studies": [
+          {
+            "name": "BSK_BE3C_PAI1_down",
+            "type": "cell-based",
+            "description": "BSK_BE3C_PAI1, is one of 11 assay component(s) measured or calculated from the BSK_BE3C assay. It is designed to make measurements of enzyme-linked immunosorbent assay, a form of binding reporter, as detected with fluorescence intensity signals by Enzyme-linked immunosorbent assay technology."
+          },
+          {
+            "name": "BSK_hDFCGF_PAI1_down",
+            "type": "cell-based",
+            "description": "BSK_hDFCGF_PAI1, is one of 12 assay component(s) measured or calculated from the BSK_hDFCGF assay. It is designed to make measurements of enzyme-linked immunosorbent assay, a form of binding reporter, as detected with fluorescence intensity signals by Enzyme-linked immunosorbent assay technology."
+          }
+        ],
+        "datasource": "ToxCast"
+      },
+      {
+        "event": "osteonecrosis",
+        "eventId": null,
+        "biosamples": [],
+        "effects": [],
+        "studies": [
+          {
+            "name": "dexamethasone induced effect",
+            "type": "clinical",
+            "description": "Genetic variation linked to this safety liability: 7_101128436_G_G,G, 7_101128436_G_A,G, 7_101128436_G_A,A"
+          }
+        ],
+        "datasource": "ClinPGx"
+      }
+    ],
+    "geneticConstraint": [
+      {
+        "constraintType": "syn",
+        "exp": 206.86000061035156,
+        "obs": 196,
+        "score": 0.4505999982357025,
+        "oe": 0.9474899768829346
+      },
+      {
+        "constraintType": "mis",
+        "exp": 525.260009765625,
+        "obs": 452,
+        "score": 1.3632999658584595,
+        "oe": 0.8605300188064575
+      },
+      {
+        "constraintType": "lof",
+        "exp": 37.6879997253418,
+        "obs": 18,
+        "score": 0.019186999648809433,
+        "oe": 0.4776099920272827
+      }
+    ]
+  }
+}

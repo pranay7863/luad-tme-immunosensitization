@@ -1,0 +1,36 @@
+{
+  "query_id" : "1c180a63-8176-42a8-ba2e-fc56baf6d02d",
+  "result_type" : "entry",
+  "total_count" : 29,
+  "result_set" : [ {
+    "identifier" : "1T02",
+    "score" : 1.0
+  }, {
+    "identifier" : "3CCT",
+    "score" : 0.9449477523740768
+  }, {
+    "identifier" : "3CCW",
+    "score" : 0.9449477523740768
+  }, {
+    "identifier" : "3CD0",
+    "score" : 0.9449477523740768
+  }, {
+    "identifier" : "3CD7",
+    "score" : 0.9449477523740768
+  }, {
+    "identifier" : "3CDA",
+    "score" : 0.9449477523740768
+  }, {
+    "identifier" : "3CDB",
+    "score" : 0.9449477523740768
+  }, {
+    "identifier" : "7M3H",
+    "score" : 0.9346534712285737
+  }, {
+    "identifier" : "3CCZ",
+    "score" : 0.9314961724114257
+  }, {
+    "identifier" : "3CD5",
+    "score" : 0.9314961724114257
+  } ]
+}

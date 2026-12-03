@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 626,
+    "db_response_time_ms": 72,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (CXCL9 SPP1 macrophage polarity Science 2023) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (CXCL9 SPP1 macrophage polarity Science 2023) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "CXCL9 SPP1 macrophage polarity Science 2023",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:CXCL9 SPP1 macrophage polarity Science 2023&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4377206081",
+      "doi": "https://doi.org/10.1038/s41392-023-01452-1",
+      "display_name": "Macrophages in immunoregulation and therapeutics",
+      "publication_year": 2023,
+      "cited_by_count": 2717
+    },
+    {
+      "id": "https://openalex.org/W4385520050",
+      "doi": "https://doi.org/10.1126/science.ade2292",
+      "display_name": "CXCL9:SPP1 macrophage polarity identifies a network of cellular programs that control human cancers",
+      "publication_year": 2023,
+      "cited_by_count": 786
+    },
+    {
+      "id": "https://openalex.org/W4323038838",
+      "doi": "https://doi.org/10.1186/s13073-023-01164-9",
+      "display_name": "Tumor microenvironment remodeling after neoadjuvant immunotherapy in non-small cell lung cancer revealed by single-cell RNA sequencing",
+      "publication_year": 2023,
+      "cited_by_count": 455
+    }
+  ],
+  "group_by": []
+}

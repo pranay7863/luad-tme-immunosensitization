@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this study, code, or derived human LUAD TME simulation data, please cite it as below."
+title: "Patient-Stratified Immuno-Sensitization, Translational Escape Switches, and Multi-Cell Microenvironment Reprogramming in Human Lung Adenocarcinoma"
+type: software
+authors:
+  - family-names: "Mane"
+    given-names: "Pranay Nitin"
+    email: "hello@stylomo.com"
+    affiliation: "Stylomo AI Technologies Private Limited"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: Apache-2.0
+repository-code: "https://github.com/pranay7863/luad-tme-immunosensitization"
+url: "https://stylomo.com"
+keywords:
+  - lung adenocarcinoma
+  - tumor microenvironment
+  - single-cell RNA-seq
+  - immuno-oncology
+  - drug repurposing
+  - CellGemma
+  - Afatinib
+  - Binimetinib
+  - SPP1 macrophages
+  - cancer-associated fibroblasts
+references:
+  - type: article
+    authors:
+      - family-names: "Mane"
+        given-names: "Pranay Nitin"
+    title: "Modality Siloing, Linear Subspace Rescue, and Multi-Cell Immuno-Sensitizing Drug Repurposing in CellGemma"
+    year: 2026
+    doi: "10.5281/zenodo.24750051"

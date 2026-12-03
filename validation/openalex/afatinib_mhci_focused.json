@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 559,
+    "db_response_time_ms": 107,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (afatinib MHC class I antigen presentation lung cancer) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (afatinib MHC class I antigen presentation lung cancer) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "afatinib MHC class I antigen presentation lung cancer",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:afatinib MHC class I antigen presentation lung cancer&sort=cited_by_count:desc&per_page=5&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W3109746568",
+      "doi": "https://doi.org/10.1038/s41573-020-0090-8",
+      "display_name": "Engineering precision nanoparticles for drug delivery",
+      "publication_year": 2020,
+      "cited_by_count": 9130
+    },
+    {
+      "id": "https://openalex.org/W3033869790",
+      "doi": "https://doi.org/10.1186/s13058-020-01296-5",
+      "display_name": "Triple-negative breast cancer molecular subtyping and treatment progress",
+      "publication_year": 2020,
+      "cited_by_count": 2928
+    },
+    {
+      "id": "https://openalex.org/W3011481749",
+      "doi": "https://doi.org/10.1038/s41392-020-0116-z",
+      "display_name": "Comprehensive review of targeted therapy for colorectal cancer",
+      "publication_year": 2020,
+      "cited_by_count": 1974
+    },
+    {
+      "id": "https://openalex.org/W4308766741",
+      "doi": "https://doi.org/10.1038/s41573-022-00579-0",
+      "display_name": "Targeting HER2-positive breast cancer: advances and future directions",
+      "publication_year": 2022,
+      "cited_by_count": 1412
+    },
+    {
+      "id": "https://openalex.org/W3214173072",
+      "doi": "https://doi.org/10.1038/s41392-021-00780-4",
+      "display_name": "KRAS mutation: from undruggable to druggable in cancer",
+      "publication_year": 2021,
+      "cited_by_count": 1342
+    }
+  ],
+  "group_by": []
+}

@@ -1,0 +1,24 @@
+{
+  "search": {
+    "hits": [
+      {
+        "id": "MONDO_0005233",
+        "name": "non-small cell lung carcinoma",
+        "description": "A group of at least three distinct histological types of lung cancer, including non-small cell squamous cell carcinoma, adenocarcinoma, and large cell carcinoma. Non-small cell lung carcinomas have a poor response to conventional chemotherapy.",
+        "entity": "disease"
+      },
+      {
+        "id": "MONDO_0008903",
+        "name": "lung cancer",
+        "description": "A malignant neoplasm involving the lung.",
+        "entity": "disease"
+      },
+      {
+        "id": "MONDO_0005061",
+        "name": "lung adenocarcinoma",
+        "description": "A carcinoma that arises from the lung and is characterized by the presence of malignant glandular epithelial cells. There is a male predilection with a male to female ratio of 2:1. Usually lung adenocarcinoma is asymptomatic and is identified through screening studies or as an incidental radiologic finding. If clinical symptoms are present they include shortness of breath, cough, hemoptysis, chest pain, and fever. Tobacco smoke is a known risk factor.",
+        "entity": "disease"
+      }
+    ]
+  }
+}

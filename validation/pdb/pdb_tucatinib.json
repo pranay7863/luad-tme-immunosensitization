@@ -1,0 +1,15 @@
+{
+  "query_id" : "834a4f0f-9d85-400f-a27f-e8638b96f4ba",
+  "result_type" : "entry",
+  "total_count" : 3,
+  "result_set" : [ {
+    "identifier" : "8VB5",
+    "score" : 1.0
+  }, {
+    "identifier" : "9L0B",
+    "score" : 0.7579554795889072
+  }, {
+    "identifier" : "9L0C",
+    "score" : 0.7579554795889072
+  } ]
+}

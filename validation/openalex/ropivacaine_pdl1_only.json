@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 531,
+    "db_response_time_ms": 62,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (ropivacaine PD-L1) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (ropivacaine PD-L1) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "ropivacaine PD-L1",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:ropivacaine PD-L1&sort=cited_by_count:desc&per_page=5&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4211229530",
+      "doi": "https://doi.org/10.1007/s00268-018-4844-y",
+      "display_name": "Guidelines for Perioperative Care in Elective Colorectal Surgery: Enhanced Recovery After Surgery (ERAS \u00ae) Society Recommendations: 2018",
+      "publication_year": 2018,
+      "cited_by_count": 2793
+    },
+    {
+      "id": "https://openalex.org/W3015776834",
+      "doi": "https://doi.org/10.1111/jcmm.15194",
+      "display_name": "Mitochondrial biogenesis: An update",
+      "publication_year": 2020,
+      "cited_by_count": 834
+    },
+    {
+      "id": "https://openalex.org/W3140967360",
+      "doi": "https://doi.org/10.3390/ijms22073765",
+      "display_name": "Anti-Angiogenic Therapy: Current Challenges and Future Perspectives",
+      "publication_year": 2021,
+      "cited_by_count": 484
+    },
+    {
+      "id": "https://openalex.org/W4315700889",
+      "doi": "https://doi.org/10.1186/s12943-022-01708-4",
+      "display_name": "Advancements in nanoparticle-based treatment approaches for skin cancer therapy",
+      "publication_year": 2023,
+      "cited_by_count": 425
+    },
+    {
+      "id": "https://openalex.org/W2135900115",
+      "doi": "https://doi.org/10.1093/brain/aws225",
+      "display_name": "Neurological perspectives on voltage-gated sodium channels",
+      "publication_year": 2012,
+      "cited_by_count": 403
+    }
+  ],
+  "group_by": []
+}

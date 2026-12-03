@@ -1,0 +1,9 @@
+donor,stage,tissue_type,treatment,is_metastasis,is_treated,baseline_B2M,baseline_STK11,baseline_SMAD3,baseline_SERPINE1,cd8_to_epi,n_B2M_up,n_HLA_up,n_TGFB1_dn,n_SMAD3_dn,n_SERPINE1_up,n_CD274_up
+HTA8_1029,IIIB,Primary,Naive,0,0,0.728,0.025,0.051,0.0,0.109,11,8,2,0,4,2
+HTA8_1031,IIIA,Metastasis,Treated,1,1,1.281,0.153,0.171,0.134,0.09,7,5,1,0,1,2
+HTA8_1028,IV,Metastasis,Treated,1,1,1.035,0.114,0.078,0.108,0.205,6,5,1,1,2,2
+HTA8_1030,IV,Metastasis,Treated,1,1,1.979,0.245,0.268,0.174,0.071,2,2,1,1,1,2
+HTA8_1023,IIB,Primary,Treated,0,1,2.97,0.264,0.474,0.01,0.168,5,6,1,1,1,2
+HTA8_1016,IV,Primary,Naive,0,0,3.512,0.118,0.132,0.019,1.13,2,2,1,1,1,2
+HTA8_1005,IIB,Primary,Treated,0,1,3.179,0.099,0.089,0.007,1.052,4,1,1,0,1,2
+HTA8_1027,IIIA,Primary,Treated,0,1,4.323,0.019,0.102,0.01,0.867,3,4,0,0,2,0

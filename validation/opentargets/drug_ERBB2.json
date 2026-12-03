@@ -1,0 +1,221 @@
+{
+  "target": {
+    "id": "ENSG00000141736",
+    "approvedSymbol": "ERBB2",
+    "tractability": [
+      {
+        "modality": "SM",
+        "label": "Approved Drug",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Structure with Ligand",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "High-Quality Ligand",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "High-Quality Pocket",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "Med-Quality Pocket",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Druggable Family",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "Approved Drug",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt loc high conf",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "GO CC high conf",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt loc med conf",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt SigP or TMHMM",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "GO CC med conf",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "Human Protein Atlas loc",
+        "value": true
+      },
+      {
+        "modality": "PR",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Literature",
+        "value": true
+      },
+      {
+        "modality": "PR",
+        "label": "UniProt Ubiquitination",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Database Ubiquitination",
+        "value": true
+      },
+      {
+        "modality": "PR",
+        "label": "Half-life Data",
+        "value": true
+      },
+      {
+        "modality": "PR",
+        "label": "Small Molecule Binder",
+        "value": true
+      },
+      {
+        "modality": "OC",
+        "label": "Approved Drug",
+        "value": true
+      },
+      {
+        "modality": "OC",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "OC",
+        "label": "Phase 1 Clinical",
+        "value": false
+      }
+    ],
+    "safetyLiabilities": [
+      {
+        "event": "cardiotoxicity",
+        "eventId": null,
+        "biosamples": [],
+        "effects": [],
+        "studies": [
+          {
+            "name": "trastuzumab induced effect",
+            "type": "clinical",
+            "description": "Genetic variation linked to this safety liability: 17_39723335_A_A,G, 17_39723335_A_A,A"
+          }
+        ],
+        "datasource": "ClinPGx"
+      },
+      {
+        "event": "heart disease",
+        "eventId": "MONDO_0005267",
+        "biosamples": [
+          {
+            "cellFormat": null,
+            "cellLabel": null,
+            "tissueLabel": "cardiovascular system"
+          }
+        ],
+        "effects": [],
+        "studies": [
+          {
+            "name": null,
+            "type": "preclinical",
+            "description": "Important for the heart and vasculature based on findings in genetically modified or kinase-inhibitor-treated mice. Role of kinase in heart/vasculature: Cardiomyocyte survival and homeostasis; maintenance of left ventricular function"
+          }
+        ],
+        "datasource": "Force et al. (2011)"
+      },
+      {
+        "event": "more sensitive to trastuzamab",
+        "eventId": null,
+        "biosamples": [],
+        "effects": [],
+        "studies": [
+          {
+            "name": "trastuzumab induced effect",
+            "type": "clinical",
+            "description": "Genetic variation linked to this safety liability: 17_39723335_A_G,G"
+          }
+        ],
+        "datasource": "ClinPGx"
+      }
+    ],
+    "geneticConstraint": [
+      {
+        "constraintType": "syn",
+        "exp": 678.75,
+        "obs": 633,
+        "score": 1.047700047492981,
+        "oe": 0.9326000213623047
+      },
+      {
+        "constraintType": "mis",
+        "exp": 1655.0999755859375,
+        "obs": 1205,
+        "score": 4.718100070953369,
+        "oe": 0.7280700206756592
+      },
+      {
+        "constraintType": "lof",
+        "exp": 149.0399932861328,
+        "obs": 61,
+        "score": 0.2452400028705597,
+        "oe": 0.40928998589515686
+      }
+    ]
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "target": {
+    "id": "ENSG00000118046",
+    "approvedSymbol": "STK11",
+    "tractability": [
+      {
+        "modality": "SM",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Structure with Ligand",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "High-Quality Ligand",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "High-Quality Pocket",
+        "value": false
+      },
+      {
+        "modality": "SM",
+        "label": "Med-Quality Pocket",
+        "value": true
+      },
+      {
+        "modality": "SM",
+        "label": "Druggable Family",
+        "value": true
+      },
+      {
+        "modality": "AB",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt loc high conf",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "GO CC high conf",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt loc med conf",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "UniProt SigP or TMHMM",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "GO CC med conf",
+        "value": false
+      },
+      {
+        "modality": "AB",
+        "label": "Human Protein Atlas loc",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Phase 1 Clinical",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Literature",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "UniProt Ubiquitination",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Database Ubiquitination",
+        "value": false
+      },
+      {
+        "modality": "PR",
+        "label": "Half-life Data",
+        "value": true
+      },
+      {
+        "modality": "PR",
+        "label": "Small Molecule Binder",
+        "value": true
+      },
+      {
+        "modality": "OC",
+        "label": "Approved Drug",
+        "value": false
+      },
+      {
+        "modality": "OC",
+        "label": "Advanced Clinical",
+        "value": false
+      },
+      {
+        "modality": "OC",
+        "label": "Phase 1 Clinical",
+        "value": false
+      }
+    ],
+    "safetyLiabilities": [
+      {
+        "event": "heart disease",
+        "eventId": "MONDO_0005267",
+        "biosamples": [
+          {
+            "cellFormat": null,
+            "cellLabel": null,
+            "tissueLabel": "cardiovascular system"
+          }
+        ],
+        "effects": [],
+        "studies": [
+          {
+            "name": null,
+            "type": "preclinical",
+            "description": "Important for the heart and vasculature based on findings in genetically modified or kinase-inhibitor-treated mice. Role of kinase in heart/vasculature: Activates AMPK which is pro-angiogenic in heart"
+          }
+        ],
+        "datasource": "Force et al. (2011)"
+      }
+    ],
+    "geneticConstraint": [
+      {
+        "constraintType": "syn",
+        "exp": 255.77999877929688,
+        "obs": 330,
+        "score": -2.768899917602539,
+        "oe": 1.2901999950408936
+      },
+      {
+        "constraintType": "mis",
+        "exp": 605,
+        "obs": 475,
+        "score": 2.2541000843048096,
+        "oe": 0.7851300239562988
+      },
+      {
+        "constraintType": "lof",
+        "exp": 47.305999755859375,
+        "obs": 8,
+        "score": 1,
+        "oe": 0.1691100001335144
+      }
+    ]
+  }
+}

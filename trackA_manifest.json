@@ -1,0 +1,178 @@
+{
+  "study_id": "study2_trackA_real_patient_luad_v1",
+  "dataset": "HTAN MSK Lung Adenocarcinoma (Nature Immunology 2023; CZ CELLxGENE d41f45c1-1b7b-4573-a998-ac5c5acb1647; DOI: 10.1038/s41590-023-01504-2)",
+  "cohort_file": "htan_msk_luad_cohort.json",
+  "patients_all8": [
+    "HTA8_1029",
+    "HTA8_1031",
+    "HTA8_1028",
+    "HTA8_1030",
+    "HTA8_1023",
+    "HTA8_1016",
+    "HTA8_1005",
+    "HTA8_1027"
+  ],
+  "patients_cyto4": [
+    "HTA8_1030",
+    "HTA8_1023",
+    "HTA8_1016",
+    "HTA8_1005"
+  ],
+  "drug_order": [
+    "Trametinib",
+    "Binimetinib",
+    "Dabrafenib",
+    "Pitavastatin",
+    "Pravastatin",
+    "Ropivacaine",
+    "Levobupivacaine",
+    "Tucatinib",
+    "Afatinib",
+    "Abemaciclib",
+    "Decitabine",
+    "Panobinostat",
+    "Everolimus",
+    "Tofacitinib",
+    "Dexamethasone",
+    "Aspirin"
+  ],
+  "drugs": {
+    "Trametinib": {
+      "tahoe_name": "Trametinib",
+      "smiles": "CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5",
+      "conc_um": 0.5,
+      "drug_class": "MEK1/2",
+      "role": "Lead Stage-0 clean TGFB1 suppressor (AUROC 0.856 class)"
+    },
+    "Binimetinib": {
+      "tahoe_name": "Binimetinib",
+      "smiles": "CN1C=NC2=C1C=C(C(=C2F)NC3=C(C=C(C=C3)Br)F)C(=O)NOCCO",
+      "conc_um": 0.5,
+      "drug_class": "MEK1/2",
+      "role": "2nd FDA MEK1/2i class replicate"
+    },
+    "Dabrafenib": {
+      "tahoe_name": "Dabrafenib",
+      "smiles": "CC(C)(C)C1=NC(=C(S1)C2=NC(=NC=C2)N)C3=C(C(=CC=C3)NS(=O)(=O)C4=C(C=CC=C4F)F)F",
+      "conc_um": 0.5,
+      "drug_class": "BRAF/RAF1",
+      "role": "FDA NSCLC MAPK comparator"
+    },
+    "Pitavastatin": {
+      "tahoe_name": "Pitavastatin (Calcium)",
+      "smiles": "C1C(C1)C2=NC3=CC=CC=C3C(=C2/C=C/[C@@H](O)C[C@@H](O)CC(=O)[O-])C4=CC=C(C=C4)F.C1C(C1)C2=NC3=CC=CC=C3C(=C2/C=C/[C@@H](O)C[C@@H](O)CC(=O)[O-])C4=CC=C(C=C4)F.[Ca+2]",
+      "conc_um": 0.5,
+      "drug_class": "HMGCR/NR4A2",
+      "role": "Lipophilic statin (Stage-0 +B2M / +SERPINE1 switch)"
+    },
+    "Pravastatin": {
+      "tahoe_name": "Pravastatin (sodium)",
+      "smiles": "CCC(C)C(=O)OC1CC(C=C2C1C(C(C=C2)C)CCC(CC(CC(=O)[O-])O)O)O.[Na+]",
+      "conc_um": 0.5,
+      "drug_class": "HMGCR",
+      "role": "Hydrophilic statin class comparator"
+    },
+    "Ropivacaine": {
+      "tahoe_name": "Ropivacaine (hydrochloride monohydrate)",
+      "smiles": "CCCN1CCCCC1C(=O)NC2=C(C=CC=C2C)C.O.Cl",
+      "conc_um": 0.5,
+      "drug_class": "SCN-Amide",
+      "role": "Pipecoloxylidide amide (Stage-0 +CD274 translational cliff)"
+    },
+    "Levobupivacaine": {
+      "tahoe_name": "Levobupivacaine (hydrochloride)",
+      "smiles": "CCCCN1CCCCC1C(=O)NC2=C(C=CC=C2C)C.Cl",
+      "conc_um": 0.5,
+      "drug_class": "SCN-Amide",
+      "role": "2nd pipecoloxylidide class replicate"
+    },
+    "Tucatinib": {
+      "tahoe_name": "Tucatinib",
+      "smiles": "CC1=C(C=CC(=C1)NC2=NC=NC3=C2C=C(C=C3)NC4=NC(CO4)(C)C)OC5=CC6=NC=NN6C=C5",
+      "conc_um": 0.5,
+      "drug_class": "ERBB2",
+      "role": "Selective HER2 TKI (IC50 2.0nM, 225x over EGFR)"
+    },
+    "Afatinib": {
+      "tahoe_name": "Afatinib",
+      "smiles": "CN(C)CC=CC(=O)NC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC(=C(C=C3)F)Cl)OC4CCOC4",
+      "conc_um": 0.5,
+      "drug_class": "EGFR/ERBB2",
+      "role": "FDA NSCLC dual EGFR/HER2 covalent TKI"
+    },
+    "Abemaciclib": {
+      "tahoe_name": "Abemaciclib",
+      "smiles": "CCN1CCN(CC1)CC2=CN=C(C=C2)NC3=NC=C(C(=N3)C4=CC5=C(C(=C4)F)N=C(N5C(C)C)C)F",
+      "conc_um": 0.5,
+      "drug_class": "CDK4/6",
+      "role": "FDA CDK4/6i MHC-I/viral-mimicry bench (AUROC 0.819 class)"
+    },
+    "Decitabine": {
+      "tahoe_name": "Decitabine",
+      "smiles": "C1C(C(OC1N2C=NC(=NC2=O)N)CO)O",
+      "conc_um": 0.5,
+      "drug_class": "DNMT",
+      "role": "FDA hypomethylating MHC-I/IFN sensitizer (AUROC 0.778 class)"
+    },
+    "Panobinostat": {
+      "tahoe_name": "Panobinostat",
+      "smiles": "CC1=C(C2=CC=CC=C2N1)CCNCC3=CC=C(C=C3)C=CC(=O)NO",
+      "conc_um": 0.5,
+      "drug_class": "HDAC",
+      "role": "FDA pan-HDACi epigenetic antigen-presentation opener"
+    },
+    "Everolimus": {
+      "tahoe_name": "Everolimus",
+      "smiles": "CC1CCC2CC(C(=CC=CC=CC(CC(C(=O)C(C(C(=CC(C(=O)CC(OC(=O)C3CCCCN3C(=O)C(=O)C1(O2)O)C(C)CC4CCC(C(C4)OC)OCCO)C)C)O)OC)C)C)C)OC",
+      "conc_um": 0.5,
+      "drug_class": "mTOR",
+      "role": "FDA mTORi (highest CellGemma class AUROC 0.962)"
+    },
+    "Tofacitinib": {
+      "tahoe_name": "Tofacitinib",
+      "smiles": "CC1CCN(CC1N(C)C2=NC=NC3=C2C=CN3)C(=O)CC#N",
+      "conc_um": 0.5,
+      "drug_class": "JAK1/2/3",
+      "role": "Clinical IFN/MHC-I blockade negative-immune control"
+    },
+    "Dexamethasone": {
+      "tahoe_name": "Dexamethasone",
+      "smiles": "CC1CC2C3CCC4=CC(=O)C=CC4(C3(C(CC2(C1(C(=O)CO)O)C)O)F)C",
+      "conc_um": 0.5,
+      "drug_class": "NR3C1",
+      "role": "Clinical steroid anti-PD-1 resistance control"
+    },
+    "Aspirin": {
+      "tahoe_name": "Aspirin",
+      "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+      "conc_um": 0.5,
+      "drug_class": "PTGS1/2",
+      "role": "Inert / negative specificity control"
+    }
+  },
+  "cytokine_arms": [
+    [
+      "IFNG",
+      [
+        "IFNG"
+      ]
+    ],
+    [
+      "TGFB1",
+      [
+        "TGFB1"
+      ]
+    ],
+    [
+      "IFNG+TGFB1",
+      [
+        "IFNG",
+        "TGFB1"
+      ]
+    ]
+  ],
+  "compartments_cyto": [
+    "CAF_Fibroblast",
+    "TAM_SPP1_GPNMB"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 387,
+    "db_response_time_ms": 79,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (periostin POSTN cancer-associated fibroblast interferon lung adenocarcinoma) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (periostin POSTN cancer-associated fibroblast interferon lung adenocarcinoma) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "periostin POSTN cancer-associated fibroblast interferon lung adenocarcinoma",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:periostin POSTN cancer-associated fibroblast interferon lung adenocarcinoma&sort=cited_by_count:desc&per_page=5&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W3205475594",
+      "doi": "https://doi.org/10.1186/s12943-021-01428-1",
+      "display_name": "Crosstalk between cancer-associated fibroblasts and immune cells in the tumor microenvironment: new findings and future perspectives",
+      "publication_year": 2021,
+      "cited_by_count": 2580
+    },
+    {
+      "id": "https://openalex.org/W2135548733",
+      "doi": "https://doi.org/10.1186/gb-2007-8-5-r76",
+      "display_name": "Identification of conserved gene expression features between murine mammary carcinoma models and human breast tumors",
+      "publication_year": 2007,
+      "cited_by_count": 1628
+    },
+    {
+      "id": "https://openalex.org/W4313382384",
+      "doi": "https://doi.org/10.1038/s41392-022-01259-6",
+      "display_name": "Targeting integrin pathways: mechanisms and advances in therapy",
+      "publication_year": 2023,
+      "cited_by_count": 1381
+    },
+    {
+      "id": "https://openalex.org/W4365446439",
+      "doi": "https://doi.org/10.1016/j.cell.2023.03.016",
+      "display_name": "Fibroblasts in cancer: Unity in heterogeneity",
+      "publication_year": 2023,
+      "cited_by_count": 548
+    },
+    {
+      "id": "https://openalex.org/W4386415224",
+      "doi": "https://doi.org/10.1038/s41419-023-06110-6",
+      "display_name": "Stromal cells in the tumor microenvironment: accomplices of tumor progression?",
+      "publication_year": 2023,
+      "cited_by_count": 545
+    }
+  ],
+  "group_by": []
+}

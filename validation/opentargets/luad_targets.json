@@ -1,0 +1,186 @@
+{
+  "disease": {
+    "id": "MONDO_0005061",
+    "name": "lung adenocarcinoma",
+    "associatedTargets": {
+      "count": 10770,
+      "rows": [
+        {
+          "target": {
+            "id": "ENSG00000146648",
+            "approvedSymbol": "EGFR"
+          },
+          "score": 0.8217157544664745
+        },
+        {
+          "target": {
+            "id": "ENSG00000141510",
+            "approvedSymbol": "TP53"
+          },
+          "score": 0.7400461164310317
+        },
+        {
+          "target": {
+            "id": "ENSG00000133703",
+            "approvedSymbol": "KRAS"
+          },
+          "score": 0.7381272024393816
+        },
+        {
+          "target": {
+            "id": "ENSG00000157764",
+            "approvedSymbol": "BRAF"
+          },
+          "score": 0.7026584503947546
+        },
+        {
+          "target": {
+            "id": "ENSG00000118046",
+            "approvedSymbol": "STK11"
+          },
+          "score": 0.6960909070141903
+        },
+        {
+          "target": {
+            "id": "ENSG00000157168",
+            "approvedSymbol": "NRG1"
+          },
+          "score": 0.6733062501576483
+        },
+        {
+          "target": {
+            "id": "ENSG00000171094",
+            "approvedSymbol": "ALK"
+          },
+          "score": 0.6614364719894208
+        },
+        {
+          "target": {
+            "id": "ENSG00000047936",
+            "approvedSymbol": "ROS1"
+          },
+          "score": 0.653856505690225
+        },
+        {
+          "target": {
+            "id": "ENSG00000141736",
+            "approvedSymbol": "ERBB2"
+          },
+          "score": 0.6519124435967683
+        },
+        {
+          "target": {
+            "id": "ENSG00000182872",
+            "approvedSymbol": "RBM10"
+          },
+          "score": 0.6518958979506031
+        },
+        {
+          "target": {
+            "id": "ENSG00000079999",
+            "approvedSymbol": "KEAP1"
+          },
+          "score": 0.6355828849651424
+        },
+        {
+          "target": {
+            "id": "ENSG00000143924",
+            "approvedSymbol": "EML4"
+          },
+          "score": 0.6207002404556641
+        },
+        {
+          "target": {
+            "id": "ENSG00000139687",
+            "approvedSymbol": "RB1"
+          },
+          "score": 0.6196502892649213
+        },
+        {
+          "target": {
+            "id": "ENSG00000073282",
+            "approvedSymbol": "TP63"
+          },
+          "score": 0.6146192635825035
+        },
+        {
+          "target": {
+            "id": "ENSG00000165731",
+            "approvedSymbol": "RET"
+          },
+          "score": 0.6019984447860949
+        },
+        {
+          "target": {
+            "id": "ENSG00000164362",
+            "approvedSymbol": "TERT"
+          },
+          "score": 0.5943160466115432
+        },
+        {
+          "target": {
+            "id": "ENSG00000105976",
+            "approvedSymbol": "MET"
+          },
+          "score": 0.5897543302364396
+        },
+        {
+          "target": {
+            "id": "ENSG00000149311",
+            "approvedSymbol": "ATM"
+          },
+          "score": 0.5867665378655668
+        },
+        {
+          "target": {
+            "id": "ENSG00000127616",
+            "approvedSymbol": "SMARCA4"
+          },
+          "score": 0.5801101156161586
+        },
+        {
+          "target": {
+            "id": "ENSG00000168702",
+            "approvedSymbol": "LRP1B"
+          },
+          "score": 0.5790575869876459
+        },
+        {
+          "target": {
+            "id": "ENSG00000121879",
+            "approvedSymbol": "PIK3CA"
+          },
+          "score": 0.5689322931333639
+        },
+        {
+          "target": {
+            "id": "ENSG00000147889",
+            "approvedSymbol": "CDKN2A"
+          },
+          "score": 0.565379006060912
+        },
+        {
+          "target": {
+            "id": "ENSG00000168036",
+            "approvedSymbol": "CTNNB1"
+          },
+          "score": 0.5558496006825361
+        },
+        {
+          "target": {
+            "id": "ENSG00000178568",
+            "approvedSymbol": "ERBB4"
+          },
+          "score": 0.5558030530345431
+        },
+        {
+          "target": {
+            "id": "ENSG00000117713",
+            "approvedSymbol": "ARID1A"
+          },
+          "score": 0.5518223138384706
+        }
+      ]
+    }
+  }
+}

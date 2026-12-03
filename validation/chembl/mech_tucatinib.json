@@ -1,0 +1,42 @@
+{
+  "mechanisms": [
+    {
+      "action_type": "INHIBITOR",
+      "binding_site_comment": null,
+      "direct_interaction": 1,
+      "disease_efficacy": 1,
+      "max_phase": 4,
+      "mec_id": 4298,
+      "mechanism_comment": null,
+      "mechanism_of_action": "Receptor protein-tyrosine kinase erbB-2 inhibitor",
+      "mechanism_refs": [
+        {
+          "ref_id": "http://www.arraybiopharma.com/product-pipeline/other-compounds/arry-380-ont-380/",
+          "ref_type": "Other",
+          "ref_url": "http://www.arraybiopharma.com/product-pipeline/other-compounds/arry-380-ont-380/"
+        },
+        {
+          "ref_id": "http://www.oncothyreon.com/product_pipeline/ont-380.html",
+          "ref_type": "Other",
+          "ref_url": "http://www.oncothyreon.com/product_pipeline/ont-380.html"
+        }
+      ],
+      "molecular_mechanism": 1,
+      "molecule_chembl_id": "CHEMBL3989868",
+      "parent_molecule_chembl_id": "CHEMBL3989868",
+      "record_id": 2473687,
+      "selectivity_comment": null,
+      "site_id": null,
+      "target_chembl_id": "CHEMBL1824",
+      "variant_sequence": null
+    }
+  ],
+  "page_meta": {
+    "limit": 20,
+    "next": null,
+    "offset": 0,
+    "previous": null,
+    "total_count": 1
+  },
+  "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+}

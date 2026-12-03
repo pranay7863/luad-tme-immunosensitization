@@ -1,0 +1,252 @@
+{
+  "study_id": "study2_nsclc_tme_cocktails_v1",
+  "dataset": "HTAN MSK Lung Adenocarcinoma (Nature Immunology 2023; CZ CELLxGENE d41f45c1-1b7b-4573-a998-ac5c5acb1647; DOI: 10.1038/s41590-023-01504-2)",
+  "cohort_file": "htan_msk_luad_cohort.json",
+  "patients_all8": [
+    "HTA8_1029",
+    "HTA8_1031",
+    "HTA8_1028",
+    "HTA8_1030",
+    "HTA8_1023",
+    "HTA8_1016",
+    "HTA8_1005",
+    "HTA8_1027"
+  ],
+  "patients_cold4_tgfb1": [
+    "HTA8_1029",
+    "HTA8_1031",
+    "HTA8_1028",
+    "HTA8_1030"
+  ],
+  "patients_matched6_tme": [
+    "HTA8_1028",
+    "HTA8_1030",
+    "HTA8_1023",
+    "HTA8_1016",
+    "HTA8_1005",
+    "HTA8_1027"
+  ],
+  "patients_persister2": [
+    "HTA8_1030",
+    "HTA8_1031"
+  ],
+  "drugs": {
+    "Pitavastatin": {
+      "tahoe_name": "Pitavastatin (Calcium)",
+      "smiles": "C1C(C1)C2=NC3=CC=CC=C3C(=C2/C=C/[C@@H](O)C[C@@H](O)CC(=O)[O-])C4=CC=C(C=C4)F.C1C(C1)C2=NC3=CC=CC=C3C(=C2/C=C/[C@@H](O)C[C@@H](O)CC(=O)[O-])C4=CC=C(C=C4)F.[Ca+2]",
+      "conc_um": 0.5,
+      "role": "Lead Axis 1 (HMGCR 4.1nM + NR4A2 120nM -> B2M/MHC-I)"
+    },
+    "Pravastatin": {
+      "tahoe_name": "Pravastatin (sodium)",
+      "smiles": "CCC(C)C(=O)OC1CC(C=C2C1C(C(C=C2)C)CCC(CC(CC(=O)[O-])O)O)O.[Na+]",
+      "conc_um": 0.5,
+      "role": "Hydrophilic statin class comparator (HMGCR)"
+    },
+    "Ropivacaine": {
+      "tahoe_name": "Ropivacaine (hydrochloride monohydrate)",
+      "smiles": "CCCN1CCCCC1C(=O)NC2=C(C=CC=C2C)C.O.Cl",
+      "conc_um": 0.5,
+      "role": "Lead Axis 2/3 (Pipecoloxylidide amide -> CALR up, SMAD3 down)"
+    },
+    "Levobupivacaine": {
+      "tahoe_name": "Levobupivacaine (hydrochloride)",
+      "smiles": "CCCCN1CCCCC1C(=O)NC2=C(C=CC=C2C)C.Cl",
+      "conc_um": 0.5,
+      "role": "Pipecoloxylidide chemical-class replicate (SCN5A)"
+    },
+    "Lidocaine": {
+      "tahoe_name": "Lidocaine (hydrochloride)",
+      "smiles": "CCN(CC)CC(=O)NC1=C(C=CC=C1C)C.Cl",
+      "conc_um": 0.5,
+      "role": "Short-chain amide anesthetic comparator"
+    },
+    "Trametinib": {
+      "tahoe_name": "Trametinib",
+      "smiles": "CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5",
+      "conc_um": 0.5,
+      "role": "Lead Axis 1/3 (MEK1/2 1.6-3.4nM -> B2M up, TGFB1 down)"
+    },
+    "Tucatinib": {
+      "tahoe_name": "Tucatinib",
+      "smiles": "CC1=C(C=CC(=C1)NC2=NC=NC3=C2C=C(C=C3)NC4=NC(CO4)(C)C)OC5=CC6=NC=NN6C=C5",
+      "conc_um": 0.5,
+      "role": "Lead Axis 1/3 (HER2 2.0nM -> B2M up, SERPINE1 down)"
+    },
+    "Dabrafenib": {
+      "tahoe_name": "Dabrafenib",
+      "smiles": "CC(C)(C)C1=NC(=C(S1)C2=NC(=NC=C2)N)C3=C(C(=CC=C3)NS(=O)(=O)C4=C(C=CC=C4F)F)F",
+      "conc_um": 0.5,
+      "role": "Clinical combination control (with Trametinib, BRAF/RAF1)"
+    },
+    "Dexamethasone": {
+      "tahoe_name": "Dexamethasone",
+      "smiles": "CC1CC2C3CCC4=CC(=O)C=CC4(C3(C(CC2(C1(C(=O)CO)O)C)O)F)C",
+      "conc_um": 0.5,
+      "role": "T-cell immune-suppression & glucocorticoid positive control (NR3C1 0.2nM)"
+    },
+    "Tofacitinib": {
+      "tahoe_name": "Tofacitinib",
+      "smiles": "CC1CCN(CC1N(C)C2=NC=NC3=C2C=CN3)C(=O)CC#N",
+      "conc_um": 0.5,
+      "role": "JAK1/2/3 IFN-pathway blockade positive control"
+    },
+    "Homoharringtonine": {
+      "tahoe_name": "Homoharringtonine",
+      "smiles": "CC(C)(CCCC(CC(=O)OC)(C(=O)OC1C2C3=CC4=C(C=C3CCN5C2(CCC5)C=C1OC)OCO4)O)O",
+      "conc_um": 0.5,
+      "role": "Non-selective cytotoxic translation-inhibitor control"
+    },
+    "Aspirin": {
+      "tahoe_name": "Aspirin",
+      "smiles": "CC(=O)OC1=CC=CC=C1C(=O)O",
+      "conc_um": 0.5,
+      "role": "Negative specificity control (PTGS1/2)"
+    }
+  },
+  "cocktails_6": [
+    [
+      "Pitavastatin+Ropivacaine",
+      [
+        "Pitavastatin",
+        "Ropivacaine"
+      ]
+    ],
+    [
+      "Pitavastatin+Tucatinib",
+      [
+        "Pitavastatin",
+        "Tucatinib"
+      ]
+    ],
+    [
+      "Trametinib+Ropivacaine",
+      [
+        "Trametinib",
+        "Ropivacaine"
+      ]
+    ],
+    [
+      "Trametinib+Tucatinib",
+      [
+        "Trametinib",
+        "Tucatinib"
+      ]
+    ],
+    [
+      "Pitavastatin+Trametinib",
+      [
+        "Pitavastatin",
+        "Trametinib"
+      ]
+    ],
+    [
+      "Levobupivacaine+Pitavastatin",
+      [
+        "Levobupivacaine",
+        "Pitavastatin"
+      ]
+    ]
+  ],
+  "marker_panel": {
+    "mhc1_ifn": [
+      "B2M",
+      "HLA-A",
+      "HLA-B",
+      "HLA-C",
+      "HLA-E",
+      "TAP1",
+      "TAP2",
+      "PSMB8",
+      "PSMB9",
+      "NLRC5",
+      "STAT1",
+      "IRF1",
+      "ISG15"
+    ],
+    "icd_er": [
+      "CALR",
+      "HMGB1",
+      "HSPA5",
+      "DDIT3",
+      "ATF4",
+      "XBP1",
+      "PPP1R15A"
+    ],
+    "tgfb_emt_caf": [
+      "SMAD3",
+      "SMAD2",
+      "SMAD7",
+      "TGFB1",
+      "TGFBR1",
+      "SERPINE1",
+      "COL1A1",
+      "COL1A2",
+      "COL3A1",
+      "ACTA2",
+      "FN1",
+      "POSTN",
+      "FAP",
+      "VIM",
+      "SNAI1",
+      "SNAI2",
+      "LOXL2",
+      "TAGLN",
+      "MMP2"
+    ],
+    "checkpoints": [
+      "CD274",
+      "PDCD1LG2",
+      "LGALS9",
+      "NT5E",
+      "IDO1",
+      "CD47"
+    ],
+    "tam_polarity": [
+      "SPP1",
+      "GPNMB",
+      "CD163",
+      "MRC1",
+      "MSR1",
+      "APOE",
+      "CXCL9",
+      "CXCL10",
+      "CCL5",
+      "IL1B",
+      "TNF",
+      "HLA-DRA",
+      "CD86"
+    ],
+    "cd8_effector_exhaust": [
+      "GZMB",
+      "GZMA",
+      "PRF1",
+      "GNLY",
+      "NKG7",
+      "IFNG",
+      "CCL4",
+      "PDCD1",
+      "LAG3",
+      "HAVCR2",
+      "TOX",
+      "TIGIT",
+      "TSC22D3",
+      "FKBP5",
+      "MKI67"
+    ],
+    "target_pd": [
+      "HMGCR",
+      "HMGCS1",
+      "LDLR",
+      "SQLE",
+      "INSIG1",
+      "NR4A2",
+      "DUSP6",
+      "ETV4",
+      "ETV5",
+      "SPRY2",
+      "MYC",
+      "CCND1"
+    ]
+  }
+}

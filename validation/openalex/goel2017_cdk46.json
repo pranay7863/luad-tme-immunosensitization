@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 2086,
+    "db_response_time_ms": 116,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (CDK4/6 inhibition triggers anti-tumour immunity Goel) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (CDK4/6 inhibition triggers anti-tumour immunity Goel) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "CDK4/6 inhibition triggers anti-tumour immunity Goel",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:CDK4%2F6 inhibition triggers anti-tumour immunity Goel&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4385986528",
+      "doi": "https://doi.org/10.1186/s12943-023-01827-6",
+      "display_name": "PI3K/AKT/mTOR signaling transduction pathway and targeted therapies in cancer",
+      "publication_year": 2023,
+      "cited_by_count": 2555
+    },
+    {
+      "id": "https://openalex.org/W2116437342",
+      "doi": "https://doi.org/10.1101/gad.1971610",
+      "display_name": "The essence of senescence: Figure 1.",
+      "publication_year": 2010,
+      "cited_by_count": 2451
+    },
+    {
+      "id": "https://openalex.org/W2802528458",
+      "doi": "https://doi.org/10.1016/j.gendis.2018.05.001",
+      "display_name": "Breast cancer development and progression: Risk factors, cancer stem cells, signaling pathways, genomics, and molecular pathogenesis",
+      "publication_year": 2018,
+      "cited_by_count": 1983
+    }
+  ],
+  "group_by": []
+}

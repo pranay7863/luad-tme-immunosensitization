@@ -1,0 +1,466 @@
+{
+  "disease": {
+    "id": "MONDO_0005233",
+    "name": "non-small cell lung carcinoma",
+    "drugAndClinicalCandidates": {
+      "count": 258,
+      "rows": [
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL925",
+            "name": "TYROSINE",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL488025",
+            "name": "EXISULIND",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL5314564",
+            "name": "SUNVOZERTINIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "APPROVAL",
+          "drug": {
+            "id": "CHEMBL3707227",
+            "name": "ATEZOLIZUMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL2109204",
+            "name": "NADROPARIN CALCIUM",
+            "drugType": "Oligosaccharide",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL4297828",
+            "name": "ADEBRELIMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL120643",
+            "name": "TOCOTRIENOL",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL2103792",
+            "name": "AGATOLIMOD",
+            "drugType": "Oligonucleotide",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL4298050",
+            "name": "TIRAGOLUMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "APPROVAL",
+          "drug": {
+            "id": "CHEMBL502835",
+            "name": "NINTEDANIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL5095167",
+            "name": "BEFOTERTINIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL4650516",
+            "name": "FINOTONLIMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL1094636",
+            "name": "NIRAPARIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL64130",
+            "name": "NAPABUCASIN",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL5314952",
+            "name": "REZIVERTINIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL6068023",
+            "name": "NELADALKIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL5314712",
+            "name": "TRASTUZUMAB REZETECAN",
+            "drugType": "Antibody drug conjugate",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL2109406",
+            "name": "PATRITUMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL24828",
+            "name": "VANDETANIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL5077861",
+            "name": "OPNURASIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "APPROVAL",
+          "drug": {
+            "id": "CHEMBL1079742",
+            "name": "ERLOTINIB HYDROCHLORIDE",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL79",
+            "name": "LIDOCAINE",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL1237023",
+            "name": "DENOSUMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "APPROVAL",
+          "drug": {
+            "id": "CHEMBL4802239",
+            "name": "MOBOCERTINIB SUCCINATE",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL2108577",
+            "name": "BELAGENPUMATUCEL-L",
+            "drugType": "Cell",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL3787344",
+            "name": "NAZARTINIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL5095068",
+            "name": "IRUPLINALKIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL417",
+            "name": "EPIRUBICIN",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL1697733",
+            "name": "ACETYLCARNITINE",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "APPROVAL",
+          "drug": {
+            "id": "CHEMBL1201481",
+            "name": "PORFIMER SODIUM",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL4297571",
+            "name": "PENPULIMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL4298006",
+            "name": "ENVAFOLIMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL4298124",
+            "name": "DOSTARLIMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL1743059",
+            "name": "RACOTUMOMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL6068410",
+            "name": "OLOMORASIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL3707247",
+            "name": "OZANIMOD",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL298734",
+            "name": "LONAFARNIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL1351",
+            "name": "CARBOPLATIN",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "APPROVAL",
+          "drug": {
+            "id": "CHEMBL2103794",
+            "name": "ANAMORELIN HYDROCHLORIDE",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL1431",
+            "name": "METFORMIN",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "APPROVAL",
+          "drug": {
+            "id": "CHEMBL2108658",
+            "name": "TREMELIMUMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL2103793",
+            "name": "AGATOLIMOD SODIUM",
+            "drugType": "Oligonucleotide",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL2105717",
+            "name": "CABOZANTINIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL1235478",
+            "name": "PLATINUM",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL3186534",
+            "name": "RIVOCERANIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL5095362",
+            "name": "VOLRUSTOMIG",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL2104318",
+            "name": "DIMESNA",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL4297843",
+            "name": "TORIPALIMAB",
+            "drugType": "Antibody",
+            "maximumClinicalStage": "APPROVAL"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL4285417",
+            "name": "CERALASERTIB",
+            "drugType": "Small molecule",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "maxClinicalStage": "PHASE_3",
+          "drug": {
+            "id": "CHEMBL2108308",
+            "name": "TERTOMOTIDE",
+            "drugType": "Protein",
+            "maximumClinicalStage": "PHASE_3"
+          }
+        },
+        {
+          "_truncated": "(Showing 50 of 258 rows)"
+        }
+      ],
+      "total_count": 1066,
+      "filtered_count": 258
+    }
+  }
+}

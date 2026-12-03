@@ -1,0 +1,116 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.75in]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+
+\title{\textbf{Patient-Stratified Immuno-Sensitization, Translational Escape Switches, and Multi-Cell Microenvironment Reprogramming in Human Lung Adenocarcinoma}}
+\author{\textbf{Pranay Nitin Mane}\\
+Stylomo AI Technologies Private Limited, Dhule, Maharashtra, India\\
+\texttt{hello@stylomo.com} \quad|\quad \url{https://stylomo.com}}
+\date{December 3, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Preclinical immuno-oncology drug screens rely heavily on immortalized cancer cell lines such as A549, yet candidate immuno-sensitizers frequently fail to translate in human solid tumors due to inter-patient heterogeneity, adaptive checkpoint induction, and stromal/myeloid suppression. Operating strictly inside the verified in-distribution envelope of the single-cell perturbation foundation model CellGemma (\texttt{google/cellgemma-e4b}) established in our prior 665-simulation audit (\href{https://doi.org/10.5281/zenodo.24750051}{DOI: 10.5281/zenodo.24750051}), we conducted a \textbf{192-simulation multi-compartment translational discovery study} grounded in raw single-cell RNA-seq from \textbf{8 clinically stratified human lung adenocarcinoma (LUAD) patients} (Stage IIB--IV, Primary and Metastatic, Naive and Treated; Memorial Sloan Kettering HTAN cohort, \textit{Nature Immunology} 2023, 82,991 cells, 23 donors; verified 100\% intact \textit{B2M}/\textit{HLA-A/B/C} UMI counts after discarding a \textit{B2M}=0 cohort during QC).
+
+A 40-run \textbf{Stage 0 biological gate} confirmed native human cytokine polarity on Stage IV patient CAFs (\textit{IFNG}: \textit{-COL1A1} \#4, \textit{-ACTA2} \#5, \textit{+IRF1} \#75; \textit{TGFB1}: \textit{+ACTA2} \#18, \textit{+FN1} \#153), while pruning winner-take-all 2-drug small-molecule prompts (\textit{Pitavastatin+Ropivacaine} collapsed to 79.3--80.3\% \textit{Ropivacaine} alone despite order invariance $J=0.854$) and degenerate cancer-drug transfers onto primary CD8$^+$ T cells. Restricting discovery strictly to gated regimes (\textbf{Part A}: 16 FDA drugs $\times$ 8 pure malignant tumor clusters, 128 runs; \textbf{Part B}: native \textit{IFNG}, \textit{TGFB1}, and \textit{IFNG+TGFB1} across 4 matched patients' CAFs and \textit{SPP1}$^+$/\textit{GPNMB}$^+$ TAMs, 24 runs) and auditing against an \textbf{Aspirin negative control} (disqualifying an unbalanced Up/Down $= 3.1\text{--}4.7$ drift mode shared by \textit{Decitabine} and \textit{Pravastatin}), we uncover five biological hypotheses: (1) \textbf{Binimetinib} (MEK1/2i) and \textbf{Afatinib} (covalent EGFR/HER2 Cys797 TKI, PDB 4G5J) ignite clean Type-I IFN/MHC-I waves (\textit{+IFITM3} 8/8, $p=0.0001$; \textit{+IFITM1} 7/8, $p=0.001$; \textit{+ISG15} 6/8; \textit{+B2M} 5/8; 0/8 \textit{CD274}$^+$), with \textbf{Binimetinib} uniquely suppressing \textit{SMAD3} (4/8 vs.\ 0/120, $p=6.9\times 10^{-6}$), \textbf{Trametinib} suppressing \textit{TGFB1} (6/8, $p=0.003$), and HER2-only \textbf{Tucatinib} inducing 0/8 IFN genes despite \textit{-CCND1} (7/8); (2) \textbf{Ropivacaine/Levobupivacaine} flip from 0/20 \textit{CD274}$^+$ in A549 to \textbf{14/16 (87.5\%) \textit{CD274} (PD-L1) escape} in real human tumors ($p<10^{-14}$ vs.\ all other 14 drugs), while \textbf{Pitavastatin} engages ChEMBL-confirmed \textit{NR4A2} (120 nM EC50; \textit{+NR4A2} 6/8) and couples \textit{+B2M} (7/8) to \textit{+SERPINE1} fibrotic escape (7/8, $p=0.001$); (3) baseline tumor \textit{B2M} inversely correlates with \textit{B2M} rescuability ($\rho=-0.755$, $p=0.0305$) and \textit{TGFB1} suppressibility ($\rho=-0.764$, $p=0.0274$), while low \textit{STK11} ($\rho=-0.729$, $p=0.0404$) and \textit{SMAD3} ($\rho=-0.770$, $p=0.0255$) predict \textit{SERPINE1} escape; (4) native \textit{IFNG+TGFB1} overrides \textit{TGFB1} in \textit{SPP1}$^+$/\textit{TREM2}$^+$ TAMs (4/4 patients; \textit{-APOE}/\textit{-GPNMB}/\textit{-TREM2} 4/4 $\to$ \textit{+CXCL9}/\textit{+HLA-A}/\textit{+B2M} 4/4) while driving \textbf{\textit{+IDO1} to rank \#1--\#2 (4/4)} and expanding \textit{+CD274} (1/4 $\to$ 3/4); and (5) \textit{IFNG} collapses CAF \textit{COL1A1}/\textit{SPARC} (4/4) and Stage IV \textit{ACTA2} (\#1) while \textbf{Periostin (\textit{+POSTN}, 3/4)} persists as an IFN-$\gamma$-resistant stromal escape valve.
+\end{abstract}
+
+\section{Introduction}
+Anti-PD-1/PD-L1 immunotherapy fails in the majority of non-small cell lung cancer (NSCLC) patients due to coupled malignant MHC-I antigen-presentation silencing (\textit{B2M}/\textit{HLA-A/B/C}), TGF-$\beta$/EMT exclusion (\textit{TGFB1}/\textit{SMAD3}/\textit{SERPINE1}), fibrotic cancer-associated fibroblast (CAF) walls (\textit{COL1A1}/\textit{ACTA2}/\textit{SPARC}), and immunosuppressive \textit{SPP1}$^+$/\textit{GPNMB}$^+$/\textit{TREM2}$^+$ tumor-associated macrophages (TAMs)~\cite{bill2023}. Building strictly inside the verified pharmacological envelope of \texttt{google/cellgemma-e4b} established in our prior 665-simulation audit~\cite{mane2026}, we transition from cell-line benchmarking (A549) to real, clinically staged human lung adenocarcinoma (LUAD) tumor microenvironments (TMEs), enforcing raw-count QC, a 40-run pre-scaling biological gate, an Aspirin negative-control specificity filter, and multi-database orthogonal validation (ChEMBL, Open Targets, OpenAlex, ClinicalTrials.gov, and RCSB PDB).
+
+\section{Results}
+
+\subsection{Raw-Count QC, Curated MSK LUAD Cohort \& Stage 0 Biological Gate}
+Raw-count auditing rejected an initial 18-patient public LUAD cohort (\texttt{01ff5cf0}) in which \textit{B2M} and \textit{HLA-B} had zero total UMI counts across 117,266 cells. We curated 8 clinically stratified patients (Stage IIB--IV, Primary/Metastatic, Naive/Treated) from the uncorrupted Memorial Sloan Kettering HTAN LUAD cohort (\textit{Nature Immunology} 2023, 82,991 cells, 23 donors; 4.98M \textit{B2M} UMIs, 93.66\% \texttt{tahoe} gene overlap)~\cite{htan2023}, isolating pure malignant Phenograph clusters alongside matched CAFs, \textit{SPP1}$^+$/\textit{GPNMB}$^+$ TAMs, and CD8$^+$ T cells (Table~\ref{tab:cohort}).
+
+\begin{table}[h]
+\centering
+\caption{Curated 8-patient Memorial Sloan Kettering human LUAD discovery cohort (pure malignant clusters + matched TME).}
+\label{tab:cohort}
+\footnotesize
+\begin{tabular}{llllrrrrr}
+\toprule
+\textbf{Patient} & \textbf{Stage / Site} & \textbf{Tx} & \textbf{Pure Tumor ($n$)} & \textbf{B2M (Rank)} & \textbf{STK11} & \textbf{SMAD3} & \textbf{CAF / TAM / CD8} \\
+\midrule
+\texttt{HTA8\_1029} & IIIB Primary & Naive & 6,222 (C4) & \textbf{0.73 (\#322)} & \textbf{0.03} & 0.05 & 24 / 8 / 709 \\
+\texttt{HTA8\_1031} & IIIA Metastasis & Treated & 5,627 (C0) & \textbf{1.28 (\#201)} & 0.15 & 0.17 & 14 / 20 / 516 \\
+\texttt{HTA8\_1028} & IV Metastasis & Treated & 382 (C0) & \textbf{1.03 (\#214)} & 0.11 & 0.08 & 81 / 1,592 / 97 \\
+\texttt{HTA8\_1030} & IV Metastasis & Treated & 2,970 (C0,C38) & 1.98 (\#26) & 0.24 & \textbf{0.27} & 33 / 162 / 207 \\
+\texttt{HTA8\_1023} & IIB Primary & Treated & 710 (C26) & 2.97 (\#70) & 0.26 & \textbf{0.47} & 312 / 44 / 227 \\
+\texttt{HTA8\_1016} & IV Primary & Naive & 236 (C20) & 3.51 (\#20) & 0.12 & 0.13 & 294 / 860 / 269 \\
+\texttt{HTA8\_1005} & IIB Primary & Treated & 537 (C31) & 3.18 (\#44) & 0.10 & 0.09 & 536 / 130 / 686 \\
+\texttt{HTA8\_1027} & IIIA Primary & Treated & 221 (C33) & \textbf{4.32 (\#6)} & 0.02 & 0.10 & 99 / 135 / 346 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Our 40-run \textbf{Stage 0 Gate} confirmed textbook cytokine polarity on Stage IV patient CAFs (\texttt{HTA8\_1016}: \textit{IFNG} $\to$ \textit{-COL1A1} \#4, \textit{-ACTA2} \#5, \textit{+IRF1} \#75, \textit{+HLA-A} \#83; \textit{TGFB1} $\to$ \textit{+ACTA2} \#18, \textit{+FN1} \#153) and metastatic tumors (\texttt{HTA8\_1030}: \textit{TGFB1} $\to$ \textit{+FN1} \#1, \textit{-HLA-A}, \textit{-ISG15}). Crucially, Stage 0 disqualified two unreliable OOD prompt modes: (i) 2-drug small-molecule prompting showed winner-take-all dominance despite order invariance ($J(\text{P+R},\text{R+P})=0.854$, but both orders matched \textit{Ropivacaine} alone at $J=0.793\text{--}0.803$ vs.\ $0.048$ for \textit{Pitavastatin}), and (ii) cancer-drug transfer onto primary CD8$^+$ T cells collapsed (\textit{Dexamethasone}: $+10/-0$) or hallucinated epithelial \textit{KRT14}.
+
+\subsection{Aspirin Specificity Audit, Clean Immuno-Sensitizers \& Intraclass Divergence}
+In Part A (16 FDA drugs $\times$ 8 patients = 128 runs), \textbf{Aspirin} entered an unbalanced drift mode (median Up/Down $= 4.65$; \textit{CALR}$^+$ 8/8, \textit{HLA-C}$^+$ 7/8) shared by \textit{Decitabine} ($J=0.271$, Up/Down $=3.60$) and \textit{Pravastatin} ($J=0.217$, Up/Down $=3.11$), which were excluded (Fig.~\ref{fig:fig1}A). Across the 13 balanced drugs (Up/Down $=0.96\text{--}1.11$, $J_{\text{Asp}}=0.015\text{--}0.126$; Fig.~\ref{fig:fig1}B):
+\begin{itemize}
+\item \textbf{Binimetinib} (MEK1/2i) unlocked \textit{+IFITM3} (8/8, $p=0.0001$), \textit{+IFITM1} (6/8, $p=0.003$), \textit{+ISG15} (6/8, $p=0.003$), \textit{+IFI6} (4/8, $p=0.038$), \textit{+B2M}/\textit{+HLA-A/B} (5/8), and uniquely suppressed \textbf{\textit{-SMAD3}} (4/8 vs.\ 0/120 across all other 15 drugs, $p=6.9\times 10^{-6}$; 0/8 \textit{CD274}$^+$). \textbf{Trametinib} split orthogonally onto \textbf{\textit{-TGFB1}} (6/8, $p=0.003$) and \textit{-EGR1} (7/8, $p=0.020$) with 0/8 escape (Fig.~\ref{fig:fig2}D).
+\item \textbf{Afatinib} (covalent EGFR/HER2 Cys797 TKI, PDB 4G5J~\cite{solca2012}) unlocked \textit{+IFITM1} (7/8, $p=0.001$), \textit{+IFITM3} (6/8), \textit{+ISG15} (6/8), \textit{+IFI6} (5/8, $p=0.013$), \textit{+B2M} (5/8), and \textit{-CCND1} (6/8, $p=0.003$) with 0/8 \textit{CD274}$^+$ and 0/8 \textit{SERPINE1}$^+$ escape---whereas HER2-only \textbf{Tucatinib} (ChEMBL ERBB2 $\text{IC}_{50}=2.0$ nM vs.\ EGFR 449 nM) suppressed \textit{-CCND1} (7/8) with \textbf{0/8 IFN genes} (Fig.~\ref{fig:fig2}C). \textbf{Abemaciclib} cleanly induced \textit{+B2M} (5/8) and \textit{+CALR} (5/8) with 0/8 escape.
+\item \textit{Polarity transparency flag:} \textit{Tofacitinib} (JAK1/2/3i) unexpectedly up-shifted \textit{IFITM1}/\textit{B2M}/\textit{ISG15} in unstimulated tumor cells and is flagged as a probable JAK/STAT polarity caveat.
+\end{itemize}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_translational_cliff_and_specificity.png}
+\caption{\textbf{Aspirin specificity audit and 13-drug real-patient penetrance matrix across 8 MSK LUAD tumors.} \textbf{(A)} Negative-control drift isolation disqualifying \textit{Decitabine} and \textit{Pravastatin}. \textbf{(B)} Stage-1 active penetrance ($k/8$) and one-sided Fisher exact $p$ vs.\ Aspirin separating clean IFN/MHC-I/TGF-$\beta$-SMAD3 sensitizers (\textit{Binimetinib}, \textit{Afatinib}, \textit{Trametinib}, \textit{Abemaciclib}) from class-replicated escape flips (\textit{Pitavastatin}, \textit{Ropivacaine}, \textit{Levobupivacaine}).}
+\label{fig:fig1}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_patient_stratification_and_intraclass.png}
+\caption{\textbf{Baseline human LUAD biomarker stratification and intraclass drug divergence.} \textbf{(A--B)} Spearman correlations across $n=8$ MSK patients linking baseline \textit{B2M} to rescuability ($\rho=-0.755, p=0.0305$) and low \textit{STK11}/\textit{SMAD3} to \textit{SERPINE1} escape ($\rho=-0.729, p=0.0404$; $\rho=-0.770, p=0.0255$). \textbf{(C--D)} Intraclass divergence between dual EGFR/HER2 \textit{Afatinib} vs.\ HER2-only \textit{Tucatinib}, and MEK1/2 paralogs \textit{Binimetinib} vs.\ \textit{Trametinib}.}
+\label{fig:fig2}
+\end{figure}
+
+\subsection{The Cell-Line-to-Patient Translational Cliff \& Baseline Stratification}
+Comparing A549 (Study 1, $n=10$) against real human MSK tumors ($n=8$; Fig.~\ref{fig:fig4}A) exposed two class-replicated escape switches: (i) \textbf{Ropivacaine} and \textbf{Levobupivacaine} (pairwise $J=0.717$) inverted from 100\% \textit{CALR}$^+$/\textit{SMAD3}$^-$ and 0\% \textit{CD274}$^+$ in A549 to \textbf{14/16 (87.5\%) \textit{CD274} (PD-L1) induction} ($p=0.001$ vs.\ Aspirin; $p<10^{-14}$ vs.\ all other 14 drugs) alongside 8/8 ribosomal shutdown (\textit{RPS2/18}, \textit{RPL10}); and (ii) \textbf{Pitavastatin} engaged \textit{+NR4A2} (6/8, $p=0.003$; matching ChEMBL human \textit{NR4A2}/Nurr1 $\text{EC}_{50}=120$ nM~\cite{willems2022}, Fig.~\ref{fig:fig4}B) and \textit{+B2M} (7/8, $p=0.005$), but tightly coupled both to \textbf{\textit{+SERPINE1} (PAI-1, 7/8, $p=0.001$)} and \textit{+COL6A3} (8/8). Across patients, lower baseline \textit{B2M} predicted greater \textit{B2M} rescue ($\rho=-0.755$, $p=0.0305$) and \textit{TGFB1} suppression ($\rho=-0.764$, $p=0.0274$), while lower baseline \textit{STK11} and \textit{SMAD3} predicted \textit{SERPINE1} escape (Fig.~\ref{fig:fig2}A--B).
+
+\subsection{Native Human TME Cytokine Antagonism: TAM Polarity \& CAF \textit{POSTN} Valve}
+Across 4 matched MSK patients in Part B (24 runs; Fig.~\ref{fig:fig3}), native \textit{IFNG+TGFB1} overrode \textit{TGFB1} in \textit{SPP1}$^+$/\textit{GPNMB}$^+$ TAMs (mean $J=0.411$ vs.\ $0.054$), collapsing \textit{-APOE} (4/4, $\Delta=-0.38$ to $-0.49$), \textit{-GPNMB} (4/4), \textit{-TREM2} (4/4), \textit{-MRC1} (3/4), and \textit{-SPP1} (rank \#1--\#3 in 2/4) while activating \textit{+CXCL9} (4/4), \textit{+CXCL10/11} (3/4), \textit{+GBP1/5} (4/4), and \textit{+HLA-A/B2M} (4/4)~\cite{bill2023}. Crucially, \textit{IFNG+TGFB1} amplified \textbf{\textit{+IDO1} to rank \#1--\#2 in 4/4 patients} and expanded \textit{+CD274} from 1/4 to 3/4, explaining why unselected NSCLC \textit{Epacadostat+Pembrolizumab} trials (\texttt{KEYNOTE-654}/\texttt{NCT03322540}) missed the TGF-$\beta$-high/\textit{SPP1}$^+$-TAM-dense responsive niche. On matched CAFs (Fig.~\ref{fig:fig3}B), \textit{IFNG} collapsed \textit{-COL1A1} (4/4) and \textit{-SPARC} (4/4) and reversed Stage IV myofibroblasts (\textit{-ACTA2} \#1, $\Delta=-0.46$ in \texttt{HTA8\_1030}; \textit{-COL1A1/3A1/SPARC/1A2} \#1--\#4 in \texttt{HTA8\_1016}), while \textbf{Periostin (\textit{+POSTN}, 3/4)} persisted as an IFN-$\gamma$-resistant stromal valve.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_tme_tam_caf_reprogramming.png}
+\caption{\textbf{Native human TME cytokine antagonism (\textit{IFNG}, \textit{TGFB1}, \textit{IFNG+TGFB1}) in matched MSK LUAD TAMs and CAFs.} \textbf{(A)} Stage-2 active residual deltas ($\Delta$) in \textit{SPP1}$^+$/\textit{GPNMB}$^+$ TAMs showing 4/4 collapse of \textit{APOE/GPNMB/TREM2}, 4/4 induction of \textit{CXCL9/HLA/B2M}, and dual \textit{IDO1+CD274} brake expansion under \textit{IFNG+TGFB1}. \textbf{(B)} Matched CAF antifibrotic collapse (\textit{COL1A1/SPARC/ACTA2}) with persistent \textit{+POSTN} escape valve. \textbf{(C)} Signed Jaccard dominance confirming \textit{IFNG} overrides \textit{TGFB1}.}
+\label{fig:fig3}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_mechanistic_convergence_blueprint.png}
+\caption{\textbf{Cell-line-to-patient translational cliff and ChEMBL biochemical target convergence.} \textbf{(A)} Direct paired shift from A549 (Study 1, $n=10$) to real MSK human LUAD ($n=8$). \textbf{(B)} Normalized ChEMBL $-\log_{10}(\text{IC}_{50}/\text{EC}_{50})$ potencies relative to the 0.5~$\mu$M screening concentration ($pC=6.30$), linking covalent EGFR/HER2 (\textit{Afatinib}, PDB 4G5J), MEK1/2 (\textit{Trametinib}, PDB 7JUR~\cite{khan2020}), and \textit{Pitavastatin}'s dual HMGCR (4.1~nM) / NR4A2 (120~nM, PDB 1OVL) engagement.}
+\label{fig:fig4}
+\end{figure}
+
+\section{Discussion \& Validation Blueprint}
+Our study provides mechanistic grounding for clinical \textit{Afatinib+Pembrolizumab} immunomodulation observed in \texttt{NCT02364609}, nominates \textit{Binimetinib} (currently evaluated with anti-PD-1 in melanoma, \texttt{NCT05926960}) for \textit{B2M}-low/\textit{SMAD3}-high LUAD, and warns against unmonitored translation of cell-line hits (\textit{Ropivacaine}, \textit{Pitavastatin}) without tracking adaptive \textit{CD274} and \textit{NR4A2}--\textit{SERPINE1} escape. All findings represent \textit{in silico} hypotheses requiring direct wet-lab confirmation in patient-derived LUAD organoid + myeloid/CAF co-cultures stratified by baseline \textit{B2M} and \textit{STK11}.
+
+\begin{thebibliography}{9}\small
+\bibitem{mane2026} Mane, P. N. (2026). Modality Siloing, Linear Subspace Rescue, and Multi-Cell Immuno-Sensitizing Drug Repurposing in CellGemma (v1.0.0). \textit{Zenodo}. \url{https://doi.org/10.5281/zenodo.24750051}
+\bibitem{htan2023} HTAN MSK LUAD Cohort (2023). Transcriptional connectivity of regulatory T cells in the tumor microenvironment informs novel combination cancer therapy strategies. \textit{Nature Immunology}. \url{https://doi.org/10.1038/s41590-023-01504-2}
+\bibitem{bill2023} Bill, R. et al. (2023). CXCL9:SPP1 macrophage polarity identifies a network of cellular programs that control human cancers. \textit{Science} 381:515--524. \url{https://doi.org/10.1126/science.ade2292}
+\bibitem{willems2022} Willems, S. et al. (2022). Nurr1 Modulation Mediates Neuroprotective Effects of Statins. \textit{Advanced Science} 9:2104640. \url{https://doi.org/10.1002/advs.202104640}
+\bibitem{hu2023} Hu, J. et al. (2023). Tumor microenvironment remodeling after neoadjuvant immunotherapy in non-small cell lung cancer. \textit{Genome Medicine} 15:14. \url{https://doi.org/10.1186/s13073-023-01164-9}
+\bibitem{solca2012} Solca, F. et al. (2012). Target binding properties and cellular activity of afatinib (PDB 4G5J). \textit{J. Pharmacol. Exp. Ther.} 343:342--350.
+\bibitem{khan2020} Khan, Z. M. et al. (2020). Structural basis for the action of trametinib at KSR-bound MEK (PDB 7JUR). \textit{Nature} 588:509--514.
+\end{thebibliography}
+
+\end{document}

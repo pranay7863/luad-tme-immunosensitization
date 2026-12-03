@@ -1,0 +1,394 @@
+{
+  "target": {
+    "id": "ENSG00000113161",
+    "approvedSymbol": "HMGCR",
+    "associatedDiseases": {
+      "count": 1043,
+      "rows": [
+        {
+          "disease": {
+            "id": "HP_0003124",
+            "name": "Hypercholesterolemia"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9983721759213616
+            },
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.9151736152943981
+            },
+            {
+              "id": "europepmc",
+              "score": 0.2062558760637729
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0021187",
+            "name": "hyperlipidemia"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9973796816929478
+            },
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8643504571816673
+            },
+            {
+              "id": "europepmc",
+              "score": 0.2654159689897008
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005010",
+            "name": "coronary artery disorder"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9956481421761008
+            },
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.69499423928412
+            },
+            {
+              "id": "europepmc",
+              "score": 0.6665410463812597
+            },
+            {
+              "id": "impc",
+              "score": 0.25393269416237413
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005439",
+            "name": "familial hypercholesterolemia"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9925981607106514
+            },
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.6392697576035271
+            },
+            {
+              "id": "impc",
+              "score": 0.26530100007771146
+            },
+            {
+              "id": "europepmc",
+              "score": 0.20941803946845106
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005098",
+            "name": "stroke disorder"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9967287718625129
+            },
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.4959950646713993
+            },
+            {
+              "id": "europepmc",
+              "score": 0.26204736725780425
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0002525",
+            "name": "inherited lipid metabolism disorder"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9588536304271653
+            },
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.6139908406222115
+            },
+            {
+              "id": "europepmc",
+              "score": 0.12769496316658335
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0004995",
+            "name": "cardiovascular disorder"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9742390788072396
+            },
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.46157586983112675
+            },
+            {
+              "id": "europepmc",
+              "score": 0.24606502057575838
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0957270",
+            "name": "muscular dystrophy, limb-girdle, autosomal recessive 28"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.8399552417803925
+            },
+            {
+              "id": "orphanet",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "genomics_england",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "gene2phenotype",
+              "score": 0.3039653988058105
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005148",
+            "name": "type 2 diabetes mellitus"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9154686479174929
+            },
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.4911876061660178
+            },
+            {
+              "id": "europepmc",
+              "score": 0.8357952853305852
+            },
+            {
+              "id": "impc",
+              "score": 0.277885167588272
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005068",
+            "name": "myocardial infarction"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9953805200706594
+            },
+            {
+              "id": "europepmc",
+              "score": 0.34101663981931657
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "EFO_0003913",
+            "name": "angina pectoris"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9910011765330957
+            },
+            {
+              "id": "europepmc",
+              "score": 0.16822686572242215
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005044",
+            "name": "hypertensive disorder"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9759086356121458
+            },
+            {
+              "id": "europepmc",
+              "score": 0.39748047764234523
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005009",
+            "name": "congestive heart failure"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9907807540995033
+            },
+            {
+              "id": "europepmc",
+              "score": 0.08860888485916305
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "HP_0003119",
+            "name": "Abnormal circulating lipid concentration"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9882019686168172
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005311",
+            "name": "atherosclerosis"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.9468999682910435
+            },
+            {
+              "id": "europepmc",
+              "score": 0.36566578736767863
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0001336",
+            "name": "familial hyperlipidemia"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.788199166070067
+            },
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.6957018370543973
+            },
+            {
+              "id": "europepmc",
+              "score": 0.030396539880581056
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0004975",
+            "name": "Alzheimer disease"
+          },
+          "datasourceScores": [
+            {
+              "id": "crispr_screen",
+              "score": 0.8055170751528565
+            },
+            {
+              "id": "clinical_precedence",
+              "score": 0.5580804722074681
+            },
+            {
+              "id": "europepmc",
+              "score": 0.7832863410464129
+            },
+            {
+              "id": "expression_atlas",
+              "score": 0.009364719397570819
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005559",
+            "name": "neurodegenerative disease"
+          },
+          "datasourceScores": [
+            {
+              "id": "crispr_screen",
+              "score": 0.9340304242142267
+            },
+            {
+              "id": "europepmc",
+              "score": 0.09149004677300368
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005066",
+            "name": "metabolic disease"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.9052472488737235
+            },
+            {
+              "id": "europepmc",
+              "score": 0.07802216716901825
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0021661",
+            "name": "coronary atherosclerosis"
+          },
+          "datasourceScores": [
+            {
+              "id": "clinical_precedence",
+              "score": 0.8544124882409719
+            },
+            {
+              "id": "europepmc",
+              "score": 0.14030545369504283
+            }
+          ]
+        },
+        {
+          "_truncated": "(Showing 20 of 1043 rows)"
+        }
+      ]
+    }
+  }
+}

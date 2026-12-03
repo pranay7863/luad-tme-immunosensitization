@@ -1,0 +1,13 @@
+# Large raw single-cell matrices (download directly from CZ CELLxGENE: d41f45c1-1b7b-4573-a998-ac5c5acb1647)
+data/*.h5ad
+data/*.h5
+data/tisch_meta/
+
+# Temporary QA renders & Python caches
+paper/qa_pages/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,299 @@
+{
+  "molecules": [
+    {
+      "atc_classifications": [
+        "C10AA08"
+      ],
+      "availability_type": 1,
+      "biotherapeutic": null,
+      "black_box_warning": 0,
+      "chemical_probe": 0,
+      "chirality": 1,
+      "cross_references": [],
+      "dosed_ingredient": false,
+      "first_approval": 2009,
+      "first_in_class": 0,
+      "helm_notation": null,
+      "inorganic_flag": 0,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL1201753",
+      "molecule_hierarchy": {
+        "active_chembl_id": "CHEMBL1201753",
+        "molecule_chembl_id": "CHEMBL1201753",
+        "parent_chembl_id": "CHEMBL1201753"
+      },
+      "molecule_properties": {
+        "alogp": "4.52",
+        "aromatic_rings": 3,
+        "full_molformula": "C25H24FNO4",
+        "full_mwt": "421.47",
+        "hba": 4,
+        "hbd": 3,
+        "heavy_atoms": 31,
+        "mw_freebase": "421.47",
+        "np_likeness_score": "0.25",
+        "num_ro5_violations": 0,
+        "psa": "90.65",
+        "qed_weighted": "0.50",
+        "ro3_pass": "N",
+        "rtb": 8
+      },
+      "molecule_structures": {
+        "canonical_smiles": "O=C(O)C[C@H](O)C[C@H](O)/C=C/c1c(C2CC2)nc2ccccc2c1-c1ccc(F)cc1",
+        "molfile": "\n     RDKit          2D\n\n 31 34  0  0  1  0  0  0  0  0999 V2000\n    0.3167   -3.1917    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.3167   -3.9000    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.2958   -4.2542    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.2958   -2.8375    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.9375   -2.8375    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.9375   -4.2542    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.9083   -3.9000    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.9083   -3.1917    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.2917   -4.8667    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.6417   -4.2542    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.0042   -3.1917    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.6167   -2.8375    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.2958   -2.1292    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.5500   -3.1917    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.6167   -2.1292    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    3.3875   -2.8375    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.7750   -3.1917    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.9083   -1.7750    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.3167   -1.7750    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.2958   -0.7125    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.1625   -2.8375    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.2292   -3.1917    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    0.3167   -1.0667    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.9083   -1.0667    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.2958   -0.0042    0.0000 F   0  0  0  0  0  0  0  0  0  0  0  0\n    3.3875   -2.1292    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    2.1625   -2.1292    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.5208   -2.8375    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.5208   -4.2542    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.1333   -3.1917    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.1333   -3.9000    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n  2  1  2  0\n  3  2  1  0\n  4  1  1  0\n  5  1  1  0\n  6  2  1  0\n  7  8  1  0\n  8  4  2  0\n  9  6  1  0\n 10  6  1  0\n 11 16  1  0\n 12 11  1  0\n 13  4  1  0\n 14  5  2  0\n 15 12  2  0\n 16 17  1  0\n 17 21  1  0\n 18 13  2  0\n 19 13  1  0\n 20 23  1  0\n 21 14  1  0\n 22 12  1  0\n 23 19  2  0\n 24 18  1  0\n 25 20  1  0\n 16 26  1  1\n 21 27  1  1\n 28  8  1  0\n 29  7  1  0\n 30 28  2  0\n 31 30  1  0\n  7  3  2  0\n 10  9  1  0\n 20 24  2  0\n 31 29  2  0\nM  END\n> <chembl_id>\nCHEMBL1201753\n\n> <chembl_pref_name>\nPITAVASTATIN",
+        "standard_inchi": "InChI=1S/C25H24FNO4/c26-17-9-7-15(8-10-17)24-20-3-1-2-4-22(20)27-25(16-5-6-16)21(24)12-11-18(28)13-19(29)14-23(30)31/h1-4,7-12,16,18-19,28-29H,5-6,13-14H2,(H,30,31)/b12-11+/t18-,19-/m1/s1",
+        "standard_inchi_key": "VGYFMXBACGZSIL-MCBHFWOFSA-N"
+      },
+      "molecule_synonyms": [
+        {
+          "molecule_synonym": "NSC-760423",
+          "syn_type": "RESEARCH_CODE",
+          "synonyms": "NSC-760423"
+        },
+        {
+          "molecule_synonym": "Pitavastatin",
+          "syn_type": "ATC",
+          "synonyms": "PITAVASTATIN"
+        },
+        {
+          "molecule_synonym": "Pitavastatin",
+          "syn_type": "INN",
+          "synonyms": "PITAVASTATIN"
+        },
+        {
+          "molecule_synonym": "Pitavastatin",
+          "syn_type": "MERCK_INDEX",
+          "synonyms": "PITAVASTATIN"
+        },
+        {
+          "molecule_synonym": "Pitavastatin",
+          "syn_type": "OTHER",
+          "synonyms": "PITAVASTATIN"
+        },
+        {
+          "molecule_synonym": "Pitavastatina",
+          "syn_type": "INN_SPANISH",
+          "synonyms": "PITAVASTATINA"
+        },
+        {
+          "molecule_synonym": "Pitavastatin component of k-924  pivastatin",
+          "syn_type": "TRADE_NAME",
+          "synonyms": "PITAVASTATIN COMPONENT OF K-924  PIVASTATIN"
+        },
+        {
+          "molecule_synonym": "Pitavastatine",
+          "syn_type": "INN_FRENCH",
+          "synonyms": "PITAVASTATINE"
+        }
+      ],
+      "molecule_type": "Small molecule",
+      "natural_product": 0,
+      "oral": true,
+      "orphan": 0,
+      "parenteral": false,
+      "polymer_flag": 0,
+      "pref_name": "PITAVASTATIN",
+      "prodrug": 0,
+      "score": 42.0,
+      "structure_type": "MOL",
+      "therapeutic_flag": true,
+      "topical": false,
+      "usan_stem": "-stat-",
+      "usan_stem_definition": "enzyme inhibitors: antihyperlipidemics (HMG-CoA inhibitors)",
+      "usan_substem": "-stat- (-statin)",
+      "usan_year": null,
+      "veterinary": 0,
+      "withdrawn_flag": false
+    },
+    {
+      "atc_classifications": [],
+      "availability_type": 1,
+      "biotherapeutic": null,
+      "black_box_warning": 0,
+      "chemical_probe": 0,
+      "chirality": 1,
+      "cross_references": [
+        {
+          "xref_id": "pitavastatin%20calcium",
+          "xref_name": "pitavastatin calcium",
+          "xref_src": "DailyMed"
+        }
+      ],
+      "dosed_ingredient": true,
+      "first_approval": 2009,
+      "first_in_class": 0,
+      "helm_notation": null,
+      "inorganic_flag": 0,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL1237061",
+      "molecule_hierarchy": {
+        "active_chembl_id": "CHEMBL1201753",
+        "molecule_chembl_id": "CHEMBL1237061",
+        "parent_chembl_id": "CHEMBL1201753"
+      },
+      "molecule_properties": {
+        "alogp": "4.52",
+        "aromatic_rings": 3,
+        "full_molformula": "C50H46CaF2N2O8",
+        "full_mwt": "881.00",
+        "hba": 4,
+        "hbd": 3,
+        "heavy_atoms": 31,
+        "mw_freebase": "421.47",
+        "np_likeness_score": "0.25",
+        "num_ro5_violations": 0,
+        "psa": "90.65",
+        "qed_weighted": "0.50",
+        "ro3_pass": "N",
+        "rtb": 8
+      },
+      "molecule_structures": {
+        "canonical_smiles": "O=C([O-])C[C@H](O)C[C@H](O)/C=C/c1c(C2CC2)nc2ccccc2c1-c1ccc(F)cc1.O=C([O-])C[C@H](O)C[C@H](O)/C=C/c1c(C2CC2)nc2ccccc2c1-c1ccc(F)cc1.[Ca+2]",
+        "molfile": "\n     RDKit          2D\n\n 63 68  0  0  0  0  0  0  0  0999 V2000\n   -1.1642   -2.4983    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.1642   -1.6733    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.8787   -1.2608    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.5931   -1.6733    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.5931   -2.4983    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.3076   -1.2608    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.3076   -0.4358    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.0221   -0.0233    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.7365   -0.4358    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.4510   -0.0233    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.4510    0.8017    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.1655    1.2142    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.1655    2.0392    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.4510    2.4517    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.7365    2.0392    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.7365    1.2142    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.0221    0.8017    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.3076    1.2142    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.3076    2.0392    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.5931    2.4517    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.8787    2.0392    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.1642    2.4517    0.0000 F   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.8787    1.2142    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.5931    0.8017    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.7365   -1.2608    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.3240   -1.9753    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.1490   -1.9753    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.4497   -1.2608    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.2648   -1.6733    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.9792   -1.2608    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    0.2648   -2.4983    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    0.0000    0.0000    0.0000 Ca  0  0  0  0  0 15  0  0  0  0  0  0\n    7.1227   -2.4688    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    7.1227   -1.6438    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    6.4083   -1.2313    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.6938   -1.6438    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.6938   -2.4688    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    4.9793   -1.2313    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.9793   -0.4063    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.2648    0.0062    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.5504   -0.4063    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8359    0.0062    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8359    0.8312    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.1214    1.2437    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.1214    2.0687    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8359    2.4812    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.5504    2.0687    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.5504    1.2437    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.2648    0.8312    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.9793    1.2437    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.9793    2.0687    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.6938    2.4812    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    6.4083    2.0687    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    7.1227    2.4812    0.0000 F   0  0  0  0  0  0  0  0  0  0  0  0\n    6.4083    1.2437    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.6938    0.8312    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.5504   -1.2313    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.9629   -1.9458    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.1379   -1.9458    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    7.8372   -1.2313    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    8.5517   -1.6438    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    9.2661   -1.2313    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    8.5517   -2.4688    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n  2  1  1  6\n  2  3  1  0\n  3  4  1  0\n  4  5  1  6\n  4  6  1  0\n  6  7  2  0\n  7  8  1  0\n  8  9  2  0\n  9 10  1  0\n 10 11  2  0\n 11 12  1  0\n 12 13  2  0\n 13 14  1  0\n 14 15  2  0\n 15 16  1  0\n 11 16  1  0\n 16 17  2  0\n  8 17  1  0\n 17 18  1  0\n 18 19  2  0\n 19 20  1  0\n 20 21  2  0\n 21 22  1  0\n 21 23  1  0\n 23 24  2  0\n 18 24  1  0\n  9 25  1  0\n 25 26  1  0\n 26 27  1  0\n 25 27  1  0\n  2 28  1  0\n 28 29  1  0\n 29 30  2  0\n 29 31  1  0\n 34 33  1  6\n 34 35  1  0\n 35 36  1  0\n 36 37  1  6\n 36 38  1  0\n 38 39  2  0\n 39 40  1  0\n 40 41  2  0\n 41 42  1  0\n 42 43  2  0\n 43 44  1  0\n 44 45  2  0\n 45 46  1  0\n 46 47  2  0\n 47 48  1  0\n 43 48  1  0\n 48 49  2  0\n 40 49  1  0\n 49 50  1  0\n 50 51  2  0\n 51 52  1  0\n 52 53  2  0\n 53 54  1  0\n 53 55  1  0\n 55 56  2  0\n 50 56  1  0\n 41 57  1  0\n 57 58  1  0\n 58 59  1  0\n 57 59  1  0\n 34 60  1  0\n 60 61  1  0\n 61 62  2  0\n 61 63  1  0\nM  CHG  3  31  -1  32   2  63  -1\nM  END\n> <chembl_id>\nCHEMBL1237061\n\n> <chembl_pref_name>\nPITAVASTATIN CALCIUM",
+        "standard_inchi": "InChI=1S/2C25H24FNO4.Ca/c2*26-17-9-7-15(8-10-17)24-20-3-1-2-4-22(20)27-25(16-5-6-16)21(24)12-11-18(28)13-19(29)14-23(30)31;/h2*1-4,7-12,16,18-19,28-29H,5-6,13-14H2,(H,30,31);/q;;+2/p-2/b2*12-11+;/t2*18-,19-;/m11./s1",
+        "standard_inchi_key": "RHGYHLPFVJEAOC-FFNUKLMVSA-L"
+      },
+      "molecule_synonyms": [
+        {
+          "molecule_synonym": "Itavastatin calcium",
+          "syn_type": "OTHER",
+          "synonyms": "ITAVASTATIN CALCIUM"
+        },
+        {
+          "molecule_synonym": "Livalo",
+          "syn_type": "TRADE_NAME",
+          "synonyms": "LIVALO"
+        },
+        {
+          "molecule_synonym": "NK-104",
+          "syn_type": "RESEARCH_CODE",
+          "synonyms": "NK-104"
+        },
+        {
+          "molecule_synonym": "Pitavastatin calcium",
+          "syn_type": "FDA",
+          "synonyms": "PITAVASTATIN CALCIUM"
+        },
+        {
+          "molecule_synonym": "Pitavastatin calcium",
+          "syn_type": "JAN",
+          "synonyms": "PITAVASTATIN CALCIUM"
+        },
+        {
+          "molecule_synonym": "Pitavastatin calcium",
+          "syn_type": "OTHER",
+          "synonyms": "PITAVASTATIN CALCIUM"
+        },
+        {
+          "molecule_synonym": "Pitavastatin calcium",
+          "syn_type": "TRADE_NAME",
+          "synonyms": "PITAVASTATIN CALCIUM"
+        },
+        {
+          "molecule_synonym": "Pitavastatin calcium salt",
+          "syn_type": "MERCK_INDEX",
+          "synonyms": "PITAVASTATIN CALCIUM SALT"
+        }
+      ],
+      "molecule_type": "Small molecule",
+      "natural_product": 0,
+      "oral": true,
+      "orphan": 0,
+      "parenteral": false,
+      "polymer_flag": 0,
+      "pref_name": "PITAVASTATIN CALCIUM",
+      "prodrug": 0,
+      "score": 37.0,
+      "structure_type": "MOL",
+      "therapeutic_flag": true,
+      "topical": false,
+      "usan_stem": "-stat-",
+      "usan_stem_definition": "enzyme inhibitors: antihyperlipidemics (HMG-CoA inhibitors)",
+      "usan_substem": "-stat- (-statin)",
+      "usan_year": null,
+      "veterinary": 0,
+      "withdrawn_flag": false
+    },
+    {
+      "atc_classifications": [],
+      "availability_type": 0,
+      "biotherapeutic": null,
+      "black_box_warning": 0,
+      "chemical_probe": 0,
+      "chirality": 1,
+      "cross_references": [],
+      "dosed_ingredient": true,
+      "first_approval": 2017,
+      "first_in_class": 0,
+      "helm_notation": null,
+      "inorganic_flag": 0,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL3989920",
+      "molecule_hierarchy": {
+        "active_chembl_id": "CHEMBL1201753",
+        "molecule_chembl_id": "CHEMBL3989920",
+        "parent_chembl_id": "CHEMBL1201753"
+      },
+      "molecule_properties": {
+        "alogp": "4.52",
+        "aromatic_rings": 3,
+        "full_molformula": "C25H23FNNaO4",
+        "full_mwt": "443.45",
+        "hba": 4,
+        "hbd": 3,
+        "heavy_atoms": 31,
+        "mw_freebase": "421.47",
+        "np_likeness_score": "0.25",
+        "num_ro5_violations": 0,
+        "psa": "90.65",
+        "qed_weighted": "0.50",
+        "ro3_pass": "N",
+        "rtb": 8
+      },
+      "molecule_structures": {
+        "canonical_smiles": "O=C([O-])C[C@H](O)C[C@H](O)/C=C/c1c(C2CC2)nc2ccccc2c1-c1ccc(F)cc1.[Na+]",
+        "molfile": "\n     RDKit          2D\n\n 32 34  0  0  0  0  0  0  0  0999 V2000\n   -1.1642   -2.4983    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.1642   -1.6733    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.8787   -1.2608    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.5931   -1.6733    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.5931   -2.4983    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.3076   -1.2608    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.3076   -0.4358    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.0221   -0.0233    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.7365   -0.4358    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.4510   -0.0233    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.4510    0.8017    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.1655    1.2142    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.1655    2.0392    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.4510    2.4517    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.7365    2.0392    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.7365    1.2142    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.0221    0.8017    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.3076    1.2142    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.3076    2.0392    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.5931    2.4517    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.8787    2.0392    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.1642    2.4517    0.0000 F   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.8787    1.2142    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.5931    0.8017    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.7365   -1.2608    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.3240   -1.9753    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.1490   -1.9753    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.4497   -1.2608    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.2648   -1.6733    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.9792   -1.2608    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    0.2648   -2.4983    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    0.0000    0.0000    0.0000 Na  0  0  0  0  0 15  0  0  0  0  0  0\n  2  1  1  6\n  2  3  1  0\n  3  4  1  0\n  4  5  1  6\n  4  6  1  0\n  6  7  2  0\n  7  8  1  0\n  8  9  2  0\n  9 10  1  0\n 10 11  2  0\n 11 12  1  0\n 12 13  2  0\n 13 14  1  0\n 14 15  2  0\n 15 16  1  0\n 11 16  1  0\n 16 17  2  0\n  8 17  1  0\n 17 18  1  0\n 18 19  2  0\n 19 20  1  0\n 20 21  2  0\n 21 22  1  0\n 21 23  1  0\n 23 24  2  0\n 18 24  1  0\n  9 25  1  0\n 25 26  1  0\n 26 27  1  0\n 25 27  1  0\n  2 28  1  0\n 28 29  1  0\n 29 30  2  0\n 29 31  1  0\nM  CHG  2  31  -1  32   1\nM  END\n> <chembl_id>\nCHEMBL3989920\n\n> <chembl_pref_name>\nPITAVASTATIN SODIUM",
+        "standard_inchi": "InChI=1S/C25H24FNO4.Na/c26-17-9-7-15(8-10-17)24-20-3-1-2-4-22(20)27-25(16-5-6-16)21(24)12-11-18(28)13-19(29)14-23(30)31;/h1-4,7-12,16,18-19,28-29H,5-6,13-14H2,(H,30,31);/q;+1/p-1/b12-11+;/t18-,19-;/m1./s1",
+        "standard_inchi_key": "NBDQGOCGYHMDSJ-NRFPMOEYSA-M"
+      },
+      "molecule_synonyms": [
+        {
+          "molecule_synonym": "Nikita",
+          "syn_type": "TRADE_NAME",
+          "synonyms": "NIKITA"
+        },
+        {
+          "molecule_synonym": "Pitavastatin sodium",
+          "syn_type": "FDA",
+          "synonyms": "PITAVASTATIN SODIUM"
+        }
+      ],
+      "molecule_type": "Small molecule",
+      "natural_product": 0,
+      "oral": true,
+      "orphan": 0,
+      "parenteral": false,
+      "polymer_flag": 0,
+      "pref_name": "PITAVASTATIN SODIUM",
+      "prodrug": 0,
+      "score": 32.0,
+      "structure_type": "MOL",
+      "therapeutic_flag": true,
+      "topical": false,
+      "usan_stem": "-stat-",
+      "usan_stem_definition": "enzyme inhibitors: antihyperlipidemics (HMG-CoA inhibitors)",
+      "usan_substem": "-stat- (-statin)",
+      "usan_year": null,
+      "veterinary": 0,
+      "withdrawn_flag": false
+    }
+  ],
+  "page_meta": {
+    "limit": 3,
+    "next": "/chembl/api/data/molecule/search.json?limit=3&offset=3&q=pitavastatin",
+    "offset": 0,
+    "previous": null,
+    "total_count": 5
+  },
+  "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+}

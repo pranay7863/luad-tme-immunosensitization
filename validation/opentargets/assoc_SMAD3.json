@@ -1,0 +1,378 @@
+{
+  "target": {
+    "id": "ENSG00000166949",
+    "approvedSymbol": "SMAD3",
+    "associatedDiseases": {
+      "count": 2247,
+      "rows": [
+        {
+          "disease": {
+            "id": "MONDO_0013426",
+            "name": "aneurysm-osteoarthritis syndrome"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.9346696543675751
+            },
+            {
+              "id": "genomics_england",
+              "score": 0.9306097603319123
+            },
+            {
+              "id": "uniprot_variants",
+              "score": 0.8897742701710087
+            },
+            {
+              "id": "uniprot_literature",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "orphanet",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "gene2phenotype",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "impc",
+              "score": 0.3364289033982711
+            },
+            {
+              "id": "europepmc",
+              "score": 0.15527437741110878
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0019625",
+            "name": "familial thoracic aortic aneurysm and aortic dissection"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.9468806916461558
+            },
+            {
+              "id": "orphanet",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "europepmc",
+              "score": 0.0504165921110401
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005010",
+            "name": "coronary artery disorder"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8988618872853673
+            },
+            {
+              "id": "europepmc",
+              "score": 0.8155997463073454
+            },
+            {
+              "id": "impc",
+              "score": 0.2896182319821763
+            },
+            {
+              "id": "eva",
+              "score": 0.012158615952232422
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0004979",
+            "name": "asthma"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.9237441480125276
+            },
+            {
+              "id": "europepmc",
+              "score": 0.36814276795049344
+            },
+            {
+              "id": "expression_atlas",
+              "score": 0.018279890145946293
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0015075",
+            "name": "thyroid gland carcinoma"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.7813134963537406
+            },
+            {
+              "id": "cancer_gene_census",
+              "score": 0.4559480982087158
+            },
+            {
+              "id": "europepmc",
+              "score": 0.14494672781419035
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0006629",
+            "name": "osteoarthritis, hip"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8887812266062475
+            },
+            {
+              "id": "europepmc",
+              "score": 0.14464868980838508
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "HP_0000924",
+            "name": "Abnormality of the skeletal system"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8895465487382643
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0018954",
+            "name": "Loeys-Dietz syndrome"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.6645204701435826
+            },
+            {
+              "id": "orphanet",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "gene2phenotype",
+              "score": 0.607930797611621
+            },
+            {
+              "id": "impc",
+              "score": 0.27405520356331875
+            },
+            {
+              "id": "europepmc",
+              "score": 0.15922276816659406
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005271",
+            "name": "allergic disease"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8622631388381411
+            },
+            {
+              "id": "europepmc",
+              "score": 0.11273728563416363
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005265",
+            "name": "inflammatory bowel disease"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8278422236562367
+            },
+            {
+              "id": "europepmc",
+              "score": 0.7103409304521011
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0011786",
+            "name": "allergic rhinitis"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8465266386134627
+            },
+            {
+              "id": "europepmc",
+              "score": 0.2068872939105348
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005068",
+            "name": "myocardial infarction"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8341253557835467
+            },
+            {
+              "id": "europepmc",
+              "score": 0.38800225912612296
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005087",
+            "name": "respiratory system disorder"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8421742010778658
+            },
+            {
+              "id": "europepmc",
+              "score": 0.03554706469367951
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005405",
+            "name": "childhood onset asthma"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8387826333539891
+            },
+            {
+              "id": "europepmc",
+              "score": 0.012158615952232422
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005011",
+            "name": "Crohn disease"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.829816594201816
+            },
+            {
+              "id": "europepmc",
+              "score": 0.12556478519764563
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005101",
+            "name": "ulcerative colitis"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8218020949110567
+            },
+            {
+              "id": "europepmc",
+              "score": 0.2069014691462823
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "Orphanet_540",
+            "name": "Familial hemophagocytic lymphohistiocytosis"
+          },
+          "datasourceScores": [
+            {
+              "id": "eva",
+              "score": 0.8115335765183931
+            },
+            {
+              "id": "impc",
+              "score": 0.35047210482309954
+            },
+            {
+              "id": "europepmc",
+              "score": 0.08511031166562696
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0005965",
+            "name": "spinal stenosis"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8307156026555707
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "MONDO_0021661",
+            "name": "coronary atherosclerosis"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.8186719394219294
+            }
+          ]
+        },
+        {
+          "disease": {
+            "id": "HP_0030828",
+            "name": "Wheezing"
+          },
+          "datasourceScores": [
+            {
+              "id": "gwas_credible_sets",
+              "score": 0.81752676185803
+            }
+          ]
+        },
+        {
+          "_truncated": "(Showing 20 of 2247 rows)"
+        }
+      ]
+    }
+  }
+}

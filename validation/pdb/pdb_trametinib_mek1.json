@@ -1,0 +1,36 @@
+{
+  "query_id" : "257d4578-dd0d-4feb-83db-60542d2a12af",
+  "result_type" : "entry",
+  "total_count" : 13,
+  "result_set" : [ {
+    "identifier" : "7JUR",
+    "score" : 1.0
+  }, {
+    "identifier" : "7JUX",
+    "score" : 0.9250169771544163
+  }, {
+    "identifier" : "7JUT",
+    "score" : 0.7828097103434883
+  }, {
+    "identifier" : "7JUS",
+    "score" : 0.7821910701669909
+  }, {
+    "identifier" : "7JUQ",
+    "score" : 0.777403849100346
+  }, {
+    "identifier" : "7JUU",
+    "score" : 0.7582606128695664
+  }, {
+    "identifier" : "7JUW",
+    "score" : 0.7567503040626081
+  }, {
+    "identifier" : "7JUV",
+    "score" : 0.7506720261318994
+  }, {
+    "identifier" : "7JUY",
+    "score" : 0.7349952718730101
+  }, {
+    "identifier" : "7JUZ",
+    "score" : 0.7022646640734571
+  } ]
+}

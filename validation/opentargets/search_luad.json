@@ -1,0 +1,69 @@
+{
+  "search": {
+    "hits": [
+      {
+        "id": "MONDO_0005061",
+        "name": "lung adenocarcinoma",
+        "description": "A carcinoma that arises from the lung and is characterized by the presence of malignant glandular epithelial cells. There is a male predilection with a male to female ratio of 2:1. Usually lung adenocarcinoma is asymptomatic and is identified through screening studies or as an incidental radiologic finding. If clinical symptoms are present they include shortness of breath, cough, hemoptysis, chest pain, and fever. Tobacco smoke is a known risk factor.",
+        "entity": "disease"
+      },
+      {
+        "id": "EFO_0005288",
+        "name": "non-small cell lung adenocarcinoma",
+        "description": "Type of epithelial lung cancer arising from glandular origin.",
+        "entity": "disease"
+      },
+      {
+        "id": "MONDO_0017292",
+        "name": "well-differentiated fetal adenocarcinoma of the lung",
+        "description": "Well-differentiated fetal adenocarcinoma (WDFA) of the lung is a rare, primary, low-grade, bronchopulmonary neoplasm characterized by a well-circumscribed, usually large, pulmonary mass that is histologically composed of glycogen-rich neoplastic glands and tubules that resemble fetal lungs at 10 to 16 weeks of gestation and benign adjacent stroma. It typically presents with chest pain, cough, dyspnea, hemoptysis and/or generalized, non-specific symptoms, such as night sweats, lethargy, poor appetite and weight loss.",
+        "entity": "disease"
+      },
+      {
+        "id": "MONDO_0027772",
+        "name": "lung colloid adenocarcinoma",
+        "description": "A morphologic variant of lung adenocarcinoma characterized by the presence of mucin pools containing islands of well differentiated adenocarcinoma cells.",
+        "entity": "disease"
+      },
+      {
+        "id": "MONDO_0003892",
+        "name": "acinar lung adenocarcinoma",
+        "description": "A morphologic variant of lung adenocarcinoma characterized by the presence of acinar structures composed of columnar or cuboidal cells. (NCI05)",
+        "entity": "disease"
+      },
+      {
+        "id": "MONDO_0004970",
+        "name": "adenocarcinoma",
+        "description": "A common cancer characterized by the presence of malignant glandular cells. Morphologically, adenocarcinomas are classified according to the growth pattern (e.g., papillary, alveolar) or according to the secreting product (e.g., mucinous, serous). Representative examples of adenocarcinoma are ductal and lobular breast carcinoma, lung adenocarcinoma, renal cell carcinoma, hepatocellular carcinoma (hepatoma), colon adenocarcinoma, and prostate adenocarcinoma.",
+        "entity": "disease"
+      },
+      {
+        "id": "MONDO_0000503",
+        "name": "lung adenocarcinoma in situ",
+        "description": "A localized non-invasive adenocarcinoma of the lung measuring 3 cm or less. It is characterized by a pure lepidic growth pattern and the lack of stromal, vascular, or pleural invasion.",
+        "entity": "disease"
+      },
+      {
+        "id": "MONDO_0008903",
+        "name": "lung cancer",
+        "description": "A malignant neoplasm involving the lung.",
+        "entity": "disease"
+      },
+      {
+        "id": "MONDO_0005233",
+        "name": "non-small cell lung carcinoma",
+        "description": "A group of at least three distinct histological types of lung cancer, including non-small cell squamous cell carcinoma, adenocarcinoma, and large cell carcinoma. Non-small cell lung carcinomas have a poor response to conventional chemotherapy.",
+        "entity": "disease"
+      },
+      {
+        "id": "MONDO_0006049",
+        "name": "papillary lung adenocarcinoma",
+        "description": "A morphologic variant of lung adenocarcinoma characterized by the presence of papillary structures.",
+        "entity": "disease"
+      },
+      {
+        "_truncated": "(Showing 10 of 186 items)"
+      }
+    ]
+  }
+}

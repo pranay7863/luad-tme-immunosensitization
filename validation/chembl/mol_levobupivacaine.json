@@ -1,0 +1,245 @@
+{
+  "molecules": [
+    {
+      "atc_classifications": [
+        "N01BB10"
+      ],
+      "availability_type": 0,
+      "biotherapeutic": null,
+      "black_box_warning": 0,
+      "chemical_probe": 0,
+      "chirality": 1,
+      "cross_references": [],
+      "dosed_ingredient": false,
+      "first_approval": 1999,
+      "first_in_class": 0,
+      "helm_notation": null,
+      "inorganic_flag": 0,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL1201193",
+      "molecule_hierarchy": {
+        "active_chembl_id": "CHEMBL1201193",
+        "molecule_chembl_id": "CHEMBL1201193",
+        "parent_chembl_id": "CHEMBL1201193"
+      },
+      "molecule_properties": {
+        "alogp": "3.90",
+        "aromatic_rings": 1,
+        "full_molformula": "C18H28N2O",
+        "full_mwt": "288.44",
+        "hba": 2,
+        "hbd": 1,
+        "heavy_atoms": 21,
+        "mw_freebase": "288.44",
+        "np_likeness_score": "-1.36",
+        "num_ro5_violations": 0,
+        "psa": "32.34",
+        "qed_weighted": "0.89",
+        "ro3_pass": "N",
+        "rtb": 5
+      },
+      "molecule_structures": {
+        "canonical_smiles": "CCCCN1CCCC[C@H]1C(=O)Nc1c(C)cccc1C",
+        "molfile": "\n     RDKit          2D\n\n 21 22  0  0  1  0  0  0  0  0999 V2000\n    0.0292    0.2208    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.7417    0.6458    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4750    0.2250    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.4083    0.2208    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.6875    0.6333    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.0292   -0.6167    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4750   -0.6042    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.1792    0.6583    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.4125   -0.6167    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.1250    0.6333    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.9125   -0.6000    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.6875    1.4625    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.9042    0.2333    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.1875   -1.0167    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.1667    1.4458    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.8417   -1.0125    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.1375   -1.0292    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.1458   -1.8667    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.1250    1.4625    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.4083    1.8833    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.8625   -2.2792    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n  2  1  1  0\n  3  2  1  0\n  4  5  1  0\n  5  1  1  1\n  6  1  2  0\n  7  3  2  0\n  8  3  1  0\n  9  4  1  0\n 10  4  1  0\n 11 13  1  0\n 12  5  1  0\n 13  8  2  0\n 14  7  1  0\n 15  8  1  0\n 16  7  1  0\n 17  9  1  0\n 18 17  1  0\n 19 20  1  0\n 20 12  1  0\n 21 18  1  0\n 10 19  1  0\n 14 11  2  0\nM  END\n> <chembl_id>\nCHEMBL1201193\n\n> <chembl_pref_name>\nLEVOBUPIVACAINE",
+        "standard_inchi": "InChI=1S/C18H28N2O/c1-4-5-12-20-13-7-6-11-16(20)18(21)19-17-14(2)9-8-10-15(17)3/h8-10,16H,4-7,11-13H2,1-3H3,(H,19,21)/t16-/m0/s1",
+        "standard_inchi_key": "LEBVLXFERQHONN-INIZCTEOSA-N"
+      },
+      "molecule_synonyms": [
+        {
+          "molecule_synonym": "(-)-bupivacaine",
+          "syn_type": "OTHER",
+          "synonyms": "(-)-BUPIVACAINE"
+        },
+        {
+          "molecule_synonym": "Bupivacaine, (-)-",
+          "syn_type": "OTHER",
+          "synonyms": "BUPIVACAINE, (-)-"
+        },
+        {
+          "molecule_synonym": "Bupivacaine (-)-form",
+          "syn_type": "MERCK_INDEX",
+          "synonyms": "BUPIVACAINE (-)-FORM"
+        },
+        {
+          "molecule_synonym": "Bupivacaine, (s)-",
+          "syn_type": "OTHER",
+          "synonyms": "BUPIVACAINE, (S)-"
+        },
+        {
+          "molecule_synonym": "L-bupivacaine",
+          "syn_type": "OTHER",
+          "synonyms": "L-BUPIVACAINE"
+        },
+        {
+          "molecule_synonym": "Levobupivacaina",
+          "syn_type": "INN_SPANISH",
+          "synonyms": "LEVOBUPIVACAINA"
+        },
+        {
+          "molecule_synonym": "Levobupivacaine",
+          "syn_type": "ATC",
+          "synonyms": "LEVOBUPIVACAINE"
+        },
+        {
+          "molecule_synonym": "Levobupivacaine",
+          "syn_type": "INN",
+          "synonyms": "LEVOBUPIVACAINE"
+        },
+        {
+          "molecule_synonym": "Levobupivacaine",
+          "syn_type": "OTHER",
+          "synonyms": "LEVOBUPIVACAINE"
+        },
+        {
+          "molecule_synonym": "Novabupi",
+          "syn_type": "OTHER",
+          "synonyms": "NOVABUPI"
+        },
+        {
+          "molecule_synonym": "(s)-bupivacaine",
+          "syn_type": "OTHER",
+          "synonyms": "(S)-BUPIVACAINE"
+        }
+      ],
+      "molecule_type": "Small molecule",
+      "natural_product": 1,
+      "oral": false,
+      "orphan": 0,
+      "parenteral": true,
+      "polymer_flag": 0,
+      "pref_name": "LEVOBUPIVACAINE",
+      "prodrug": 0,
+      "score": 38.0,
+      "structure_type": "MOL",
+      "therapeutic_flag": true,
+      "topical": false,
+      "usan_stem": "-caine",
+      "usan_stem_definition": "local anesthetics",
+      "usan_substem": "-caine",
+      "usan_year": 1998,
+      "veterinary": 0,
+      "withdrawn_flag": false
+    },
+    {
+      "atc_classifications": [],
+      "availability_type": 0,
+      "biotherapeutic": null,
+      "black_box_warning": 0,
+      "chemical_probe": 0,
+      "chirality": 1,
+      "cross_references": [],
+      "dosed_ingredient": true,
+      "first_approval": 1999,
+      "first_in_class": 0,
+      "helm_notation": null,
+      "inorganic_flag": 0,
+      "max_phase": "4.0",
+      "molecule_chembl_id": "CHEMBL1200749",
+      "molecule_hierarchy": {
+        "active_chembl_id": "CHEMBL1201193",
+        "molecule_chembl_id": "CHEMBL1200749",
+        "parent_chembl_id": "CHEMBL1201193"
+      },
+      "molecule_properties": {
+        "alogp": "3.90",
+        "aromatic_rings": 1,
+        "full_molformula": "C18H29ClN2O",
+        "full_mwt": "324.90",
+        "hba": 2,
+        "hbd": 1,
+        "heavy_atoms": 21,
+        "mw_freebase": "288.44",
+        "np_likeness_score": "-1.36",
+        "num_ro5_violations": 0,
+        "psa": "32.34",
+        "qed_weighted": "0.89",
+        "ro3_pass": "N",
+        "rtb": 5
+      },
+      "molecule_structures": {
+        "canonical_smiles": "CCCCN1CCCC[C@H]1C(=O)Nc1c(C)cccc1C.Cl",
+        "molfile": "\n     RDKit          2D\n\n 22 22  0  0  0  0  0  0  0  0999 V2000\n    5.4292   -2.8542    0.0000 Cl  0  0  0  0  0  0  0  0  0  0  0  0\n    4.6667   -4.6667    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.2792   -4.3167    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n    5.8917   -4.6667    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.4250   -4.6667    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n    4.0417   -4.3042    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.6667   -5.3792    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    5.8917   -5.3792    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    6.5125   -4.3167    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.4250   -5.3792    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8125   -4.3042    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    7.1250   -5.3917    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.0417   -3.6000    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    6.5042   -5.7292    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    7.1250   -4.6792    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.2792   -5.7417    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    6.5167   -3.6042    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8125   -5.7292    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8125   -6.4417    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8125   -3.6000    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.4292   -3.2417    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.1917   -6.7917    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n  3  2  1  0\n  4  3  1  0\n  5  6  1  0\n  6  2  1  1\n  7  2  2  0\n  8  4  1  0\n  9  4  2  0\n 10  5  1  0\n 11  5  1  0\n 12 15  2  0\n 13  6  1  0\n 14  8  2  0\n 15  9  1  0\n 16  8  1  0\n 17  9  1  0\n 18 10  1  0\n 19 18  1  0\n 20 21  1  0\n 21 13  1  0\n 22 19  1  0\n 20 11  1  0\n 12 14  1  0\nM  END\n> <chembl_id>\nCHEMBL1200749\n\n> <chembl_pref_name>\nLEVOBUPIVACAINE HYDROCHLORIDE",
+        "standard_inchi": "InChI=1S/C18H28N2O.ClH/c1-4-5-12-20-13-7-6-11-16(20)18(21)19-17-14(2)9-8-10-15(17)3;/h8-10,16H,4-7,11-13H2,1-3H3,(H,19,21);1H/t16-;/m0./s1",
+        "standard_inchi_key": "SIEYLFHKZGLBNX-NTISSMGPSA-N"
+      },
+      "molecule_synonyms": [
+        {
+          "molecule_synonym": "Bupivacaine (-)-form hydrochloride",
+          "syn_type": "MERCK_INDEX",
+          "synonyms": "BUPIVACAINE (-)-FORM HYDROCHLORIDE"
+        },
+        {
+          "molecule_synonym": "CHIROCAINE",
+          "syn_type": "RESEARCH_CODE",
+          "synonyms": "CHIROCAINE"
+        },
+        {
+          "molecule_synonym": "Chirocaine",
+          "syn_type": "TRADE_NAME",
+          "synonyms": "CHIROCAINE"
+        },
+        {
+          "molecule_synonym": "Levobupivac",
+          "syn_type": "TRADE_NAME",
+          "synonyms": "LEVOBUPIVAC"
+        },
+        {
+          "molecule_synonym": "Levobupivacaine hcl",
+          "syn_type": "OTHER",
+          "synonyms": "LEVOBUPIVACAINE HCL"
+        },
+        {
+          "molecule_synonym": "Levobupivacaine hydrochloride",
+          "syn_type": "BNF",
+          "synonyms": "LEVOBUPIVACAINE HYDROCHLORIDE"
+        },
+        {
+          "molecule_synonym": "Levobupivacaine hydrochloride",
+          "syn_type": "FDA",
+          "synonyms": "LEVOBUPIVACAINE HYDROCHLORIDE"
+        },
+        {
+          "molecule_synonym": "Levobupivacaine hydrochloride",
+          "syn_type": "JAN",
+          "synonyms": "LEVOBUPIVACAINE HYDROCHLORIDE"
+        },
+        {
+          "molecule_synonym": "Levobupivacaine hydrochloride",
+          "syn_type": "OTHER",
+          "synonyms": "LEVOBUPIVACAINE HYDROCHLORIDE"
+        },
+        {
+          "molecule_synonym": "Levobupivacaine hydrochloride",
+          "syn_type": "USAN",
+          "synonyms": "LEVOBUPIVACAINE HYDROCHLORIDE"
+        }
+      ],
+      "molecule_type": "Small molecule",
+      "natural_product": 0,
+      "oral": false,
+      "orphan": 0,
+      "parenteral": true,
+      "polymer_flag": 0,
+      "pref_name": "LEVOBUPIVACAINE HYDROCHLORIDE",
+      "prodrug": 0,
+      "score": 35.0,
+      "structure_type": "MOL",
+      "therapeutic_flag": true,
+      "topical": false,
+      "usan_stem": "-caine",
+      "usan_stem_definition": "local anesthetics",
+      "usan_substem": "-caine",
+      "usan_year": 1998,
+      "veterinary": 0,
+      "withdrawn_flag": false
+    }
+  ],
+  "page_meta": {
+    "limit": 3,
+    "next": null,
+    "offset": 0,
+    "previous": null,
+    "total_count": 2
+  },
+  "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+}

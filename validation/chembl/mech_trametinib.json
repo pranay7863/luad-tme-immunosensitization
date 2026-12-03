@@ -1,0 +1,47 @@
+{
+  "mechanisms": [
+    {
+      "action_type": "INHIBITOR",
+      "binding_site_comment": null,
+      "direct_interaction": 1,
+      "disease_efficacy": 1,
+      "max_phase": 4,
+      "mec_id": 7580,
+      "mechanism_comment": "Reversible inhibitor of MEK1/2. BRAF mutations activate the BRAF pathway that includes MEK1/2 (regulators of cell proliferation). Dabrafenib inhibits a different kinase in the pathway and drug combination has a greater inhibitory effect on tumour growth.",
+      "mechanism_of_action": "Dual specificity mitogen-activated protein kinase kinase; MEK1/2 inhibitor",
+      "mechanism_refs": [
+        {
+          "ref_id": "label/2018/204114s007lbl.pdf",
+          "ref_type": "FDA",
+          "ref_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/204114s007lbl.pdf"
+        },
+        {
+          "ref_id": "nda/2013/204114Orig1s000ClinPharmR.pdf",
+          "ref_type": "FDA",
+          "ref_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2013/204114Orig1s000ClinPharmR.pdf"
+        },
+        {
+          "ref_id": "https://www.ema.europa.eu/en/documents/product-information/mekinist-epar-product-information_en.pdf",
+          "ref_type": "Other",
+          "ref_url": "https://www.ema.europa.eu/en/documents/product-information/mekinist-epar-product-information_en.pdf"
+        }
+      ],
+      "molecular_mechanism": 1,
+      "molecule_chembl_id": "CHEMBL2103875",
+      "parent_molecule_chembl_id": "CHEMBL2103875",
+      "record_id": 1699884,
+      "selectivity_comment": "Indicated for cancers with BRAF V600E or V600K mutations.",
+      "site_id": null,
+      "target_chembl_id": "CHEMBL2111289",
+      "variant_sequence": null
+    }
+  ],
+  "page_meta": {
+    "limit": 20,
+    "next": null,
+    "offset": 0,
+    "previous": null,
+    "total_count": 1
+  },
+  "_license_notice": "Data from the ChEMBL Database. Please review the licensing terms at https://www.ebi.ac.uk/chembl/"
+}
